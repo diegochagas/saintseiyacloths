@@ -176,7 +176,8 @@
     "legionaries": "Warriors of the gods of Egypt, led by Ra, who cross the Gold Saints' path in Episode G.",
     "spirits": "The warriors of Nemesis, goddess of vengeance, in Rerise of Poseidon. They wear Shells and attack the Earth after the war against Hades.",
     "nothing-servants": "Servants of Lamech, the god of Nothingness, created for the game Saint Seiya Online. Their goal is to erase all existence.",
-    "others": "Schemes that belong to no army: characters never released, Kurumada's prototypes and warriors from other series that inspired or were inspired by Saint Seiya."
+    "others": "Schemes that belong to no army: characters never released, Kurumada's prototypes and warriors from other series that inspired or were inspired by Saint Seiya.",
+    "clowns": "The Clowns (戯闘士, “warriors of the farce”) serve Demiurgos, also called Yaldabaoth, the creator god sealed in a distant dimension, in Saint Seiya: Meiou Iden – Dark Wing. Led by Julius and by Matsuri, Athena's brother, they manipulate the Holy War between Athena and Hades to set their god free. Their Four Horsemen have a Cosmo that rivals the Gold Saints."
   },
   "classes": "Classes",
   "classic": "Classic",
@@ -186,6 +187,7 @@
   "clothBy": "Cloth by",
   "clothMyth": "Cloth Myth",
   "clothRelease": "Cloth Release",
+  "clowns": "{count, plural, one {Clown} other {Clowns}}",
   "club": "Club",
   "columbaConstellation": "Columba Constellation",
   "comaBerenicesConstellation": "Coma Berenices Constellation",
@@ -401,6 +403,7 @@
   "lacertaConstellation": "Lacerta Constellation",
   "latestSchemes": "Latest schemes",
   "leader": "Leader",
+  "leaders": "Leaders",
   "leaf": "Leaf",
   "legendOfCrimsonYouth": "Legend of Crimson Youth",
   "legendOfSanctuary": "Legend of Sanctuary",

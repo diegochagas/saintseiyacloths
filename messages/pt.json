@@ -176,7 +176,8 @@
     "legionaries": "Guerreiros dos deuses do Egito, liderados por Rá, que cruzam o caminho dos Cavaleiros de Ouro em Episódio G.",
     "spirits": "Os guerreiros de Nêmesis, deusa da vingança, em Rerise of Poseidon. Vestem as Shells e atacam a Terra depois da guerra contra Hades.",
     "nothing-servants": "Servos de Lamech, o deus do Nada, criados para o jogo Saint Seiya Online. Seu objetivo é apagar toda a existência.",
-    "others": "Esquemas que não pertencem a nenhum exército: personagens nunca lançados, protótipos de Kurumada e guerreiros de outras séries que inspiraram ou foram inspiradas por Saint Seiya."
+    "others": "Esquemas que não pertencem a nenhum exército: personagens nunca lançados, protótipos de Kurumada e guerreiros de outras séries que inspiraram ou foram inspiradas por Saint Seiya.",
+    "clowns": "Os Clowns (戯闘士, “guerreiros da farsa”) servem a Demiurgo, também chamado Yaldabaoth, o deus criador selado numa dimensão distante, em Saint Seiya: Meiou Iden – Dark Wing. Liderados por Julius e Matsuri, irmão de Atena, manipulam a Guerra Santa entre Atena e Hades para libertar seu deus. Os Quatro Cavaleiros têm um Cosmo à altura dos Cavaleiros de Ouro."
   },
   "classes": "Classes",
   "classic": "Clássico",
@@ -186,6 +187,7 @@
   "clothBy": "Armadura por",
   "clothMyth": "Cloth Myth",
   "clothRelease": "Lançamento da Armadura",
+  "clowns": "{count, plural, one {Clown} other {Clowns}}",
   "club": "Clava",
   "columbaConstellation": "Constelação de Columba",
   "comaBerenicesConstellation": "Constelação de Coma Berenices",
@@ -398,6 +400,7 @@
   "lacertaConstellation": "Constelação de Lacerta",
   "latestSchemes": "Últimos esquemas",
   "leader": "Líder",
+  "leaders": "Líderes",
   "leaf": "Folha",
   "legendOfCrimsonYouth": "A Lenda dos Defensores de Atena",
   "legendOfSanctuary": "A Lenda do Santuário",

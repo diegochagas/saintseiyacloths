@@ -176,7 +176,8 @@
     "legionaries": "Guerreros de los dioses de Egipto, liderados por Ra, que se cruzan con los Caballeros de Oro en Episodio G.",
     "spirits": "Los guerreros de Némesis, diosa de la venganza, en Rerise of Poseidon. Visten las Shells y atacan la Tierra tras la guerra contra Hades.",
     "nothing-servants": "Siervos de Lamech, el dios de la Nada, creados para el juego Saint Seiya Online. Su objetivo es borrar toda la existencia.",
-    "others": "Esquemas que no pertenecen a ningún ejército: personajes nunca publicados, prototipos de Kurumada y guerreros de otras series que inspiraron o fueron inspiradas por Saint Seiya."
+    "others": "Esquemas que no pertenecen a ningún ejército: personajes nunca publicados, prototipos de Kurumada y guerreros de otras series que inspiraron o fueron inspiradas por Saint Seiya.",
+    "clowns": "Los Clowns (戯闘士, “guerreros de la farsa”) sirven a Demiurgos, también llamado Yaldabaoth, el dios creador sellado en una dimensión lejana, en Saint Seiya: Meiou Iden – Dark Wing. Liderados por Julius y por Matsuri, hermano de Atenea, manipulan la Guerra Santa entre Atenea y Hades para liberar a su dios. Sus Cuatro Jinetes tienen un cosmos que rivaliza con el de los Caballeros de Oro."
   },
   "classes": "Clases",
   "classic": "Clásico",
@@ -186,6 +187,7 @@
   "clothBy": "Armadura por",
   "clothMyth": "Cloth Myth",
   "clothRelease": "Lanzamiento de la Armadura",
+  "clowns": "{count, plural, one {Clown} other {Clowns}}",
   "club": "Clava",
   "columbaConstellation": "Constelación de Columba",
   "comaBerenicesConstellation": "Constelación de Coma Berenices",
@@ -397,6 +399,7 @@
   "lacertaConstellation": "Constelación de Lacerta",
   "latestSchemes": "Últimos esquemas",
   "leader": "Líder",
+  "leaders": "Líderes",
   "leaf": "Hoja",
   "legendOfCrimsonYouth": "Leyenda de la Juventud Carmesí",
   "legendOfSanctuary": "Leyenda del Santuario",

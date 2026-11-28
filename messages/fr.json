@@ -1357,7 +1357,8 @@
     "legionaries": "Guerriers des dieux d'Égypte, menés par Râ, qui croisent la route des Chevaliers d'Or dans Episode G.",
     "spirits": "Les guerriers de Némésis, déesse de la vengeance, dans Rerise of Poseidon. Ils portent les Shells et attaquent la Terre après la guerre contre Hadès.",
     "nothing-servants": "Serviteurs de Lamech, le dieu du Néant, créés pour le jeu Saint Seiya Online. Leur but : effacer toute existence.",
-    "others": "Schémas qui n'appartiennent à aucune armée : personnages jamais publiés, prototypes de Kurumada et guerriers d'autres séries qui ont inspiré Saint Seiya ou s'en sont inspirées."
+    "others": "Schémas qui n'appartiennent à aucune armée : personnages jamais publiés, prototypes de Kurumada et guerriers d'autres séries qui ont inspiré Saint Seiya ou s'en sont inspirées.",
+    "clowns": "Les Clowns (戯闘士, « guerriers de la farce ») servent Démiurge, aussi appelé Yaldabaoth, le dieu créateur scellé dans une dimension lointaine, dans Saint Seiya: Meiou Iden – Dark Wing. Menés par Julius et par Matsuri, le frère d'Athéna, ils manipulent la Guerre Sainte entre Athéna et Hadès pour libérer leur dieu. Leurs Quatre Cavaliers ont un Cosmos qui rivalise avec celui des Chevaliers d'Or."
   },
   "ficha": "Fiche",
   "age": "Âge",
@@ -1433,5 +1434,7 @@
   "relWesternAdaptation": "Adaptation occidentale",
   "relActionFigures": "Figurines de collection",
   "relNeverReleased": "Matériel jamais publié",
-  "vampire": "{count, plural, one {Vampire} other {Vampires}}"
+  "vampire": "{count, plural, one {Vampire} other {Vampires}}",
+  "clowns": "{count, plural, one {Clown} other {Clowns}}",
+  "leaders": "Chefs"
 }
