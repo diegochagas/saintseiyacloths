@@ -19,7 +19,9 @@
   },
   "actionFigure": "Figura de Acción",
   "adamas": "Adamas",
+  "age": "Edad",
   "alfheimChamberOfLight": "Alfheim (Cámara de la Luz)",
+  "allVersions": "Todas las versiones",
   "alphaStar": "Estrella Alfa",
   "ancestralweapon": "{count, plural, one {Arma Ancestral} other {Armas Ancestrales}}",
   "andromedaConstellation": "Constelación de Andrómeda",
@@ -44,12 +46,14 @@
   "ardraHinduConstellation": "Constelación Hindú de Ardra",
   "argoNavisFormerConstellation": "Constelación Antigua de Argo Navis",
   "ariesConstellation": "Constelación de Aries",
+  "armor": "Vestimenta",
   "artist": "Artista",
   "artists": "Artistas",
   "ashleshaHinduConstellation": "Constelación Hindú de Ashlesha",
   "ashwiniHinduConstellation": "Constelación Hindú de Ashwini",
   "asselliAndPraesepeFormerConstellation": "Constelación Antigua de Asselli y Praesepe",
   "asterionAndCharaFormerConstellation": "Constelación Antigua de Asterion y Chara",
+  "atDeath": "año de su muerte",
   "athenasReatLove": "El Gran Amor de Atenea",
   "audio": "Audio",
   "aurigaConstellation": "Constelación de Auriga",
@@ -64,8 +68,11 @@
   "betaStar": "Estrella Beta",
   "bharaniHinduConstellation": "Constelación Hindú de Bharani",
   "biChineseConstellation": "Constelación China de Bi",
+  "birthday": "Fecha de nacimiento",
+  "birthplace": "Lugar de nacimiento",
   "black": "Negro",
   "blackcloth": "Armadura Negro",
+  "bloodType": "Grupo sanguíneo",
   "blue-warriors": "Guerreros Azules",
   "blueWarriors": "Guerreros Azules",
   "bluewarrior": "Guerrero Azul",
@@ -137,6 +144,40 @@
   "chronotector": "Chronotector",
   "circinusConstellation": "Constelación de Circinus",
   "class": "Clase",
+  "classInfo": {
+    "saints": "Guerreros que protegen a Atenea y la paz en la Tierra desde la era mitológica. Son 88, uno por constelación, divididos en Bronce, Plata y Oro; luchan sin armas, quemando su cosmos, y visten Armaduras forjadas con oricalco, gamanio y polvo de estrellas.",
+    "specters": "Los 108 guerreros de Hades, uno por cada Estrella Maligna: 36 Celestes y 72 Terrestres. Despiertan cuando se rompe el sello de Atenea, en cada Guerra Santa, y visten las Sapuris, armaduras negras como el Inframundo.",
+    "mariners": "Guerreros de Poseidón, Emperador de los Mares. Siete Generales Marinos custodian los pilares que sostienen los océanos sobre el Templo Submarino; sus Escamas, hechas de oricalco, equivalen a las Armaduras de Oro.",
+    "god-warriors": "Los Dioses Guerreros de Asgard, que protegen a la representante de Odín en las heladas tierras del norte. Visten los Ropajes Divinos, ligados a las estrellas de la Osa Mayor y a las criaturas de la mitología nórdica.",
+    "blue-warriors": "Guerreros de Blue Graad, tierras de frío extremo en el norte de Siberia. Resistentes al hielo, un día dominaron esas tierras; en el manga clásico los lidera Alexei.",
+    "angels": "Guerreros celestiales al servicio de los dioses del Olimpo, como Artemisa y Apolo. Visten las Glorias y tienen un poder muy superior al de los humanos.",
+    "fallen-angels": "Los Ángeles Caídos de Lucifer, de la cuarta película. Invaden el Santuario y derrotan a los Caballeros de Oro supervivientes para que su señor domine el mundo.",
+    "corona-saints": "Caballeros de la Corona, guardianes de Febo Abel, dios del Sol y hermano de Atenea, en la tercera película. Sus armaduras tienen el brillo de la corona solar.",
+    "dryads": "Seguidoras y guerreros de Eris, diosa de la discordia. En Saintia Shō son las Dríades, espíritus nacidos de las semillas del mal; en la primera película, los Caballeros Fantasma resucitados por la diosa.",
+    "gigas": "Los Gigantes, hijos de Gea y aliados de los Titanes, liderados por Tifón. Visten las Adamas y enfrentan a los caballeros en la novela Gigantomaquia y en Episodio G.",
+    "titans": "Los doce dioses Titanes liderados por Cronos, sellados en la era mitológica. En Episodio G despiertan, vistiendo las Somas, y desafían a los Caballeros de Oro.",
+    "primordial-gods": "Las divinidades más antiguas del cosmos, como Gea, Urano y Ponto. Aparecen en Episodio G y Episodio G Requiem como la fuerza detrás de los Titanes.",
+    "olympians": "Los doce dioses del Olimpo, gobernados por Zeus. Visten las Kamui, ropajes que solo los dioses pueden usar; la Enciclopedia Taizen reveló sus esquemas.",
+    "hours": "Guerreros ligados a Cronos, el dios del tiempo. En Time Odyssey las Horas y sus aliados manipulan el tiempo contra los caballeros de Atenea.",
+    "pallasites": "Guerreros de Palas, diosa del amor y hermana de Atenea, en Saint Seiya Omega. Visten los Chronotectors y tienen el poder de detener el tiempo de las personas.",
+    "martians": "El ejército de Marte, dios de la guerra, primer gran enemigo de Saint Seiya Omega. Visten las Galaxias y están comandados por los Cuatro Reyes Celestiales.",
+    "berserkers": "Guerreros de Ares, el dios de la guerra, movidos por la furia de la batalla. Aparecen en los Gaiden de The Lost Canvas.",
+    "satellites": "Las guerreras de Artemisa, diosa de la Luna, comandadas por Calisto. Custodian el camino al Olimpo en Next Dimension.",
+    "gladiators": "Guerreros de Episodio G Assassin que empuñan espadas sagradas, reunidos en torno a Arthur Pendragon y venidos de varias líneas temporales.",
+    "faceless": "Los Sin Rostro de Episodio G Assassin: guerreros al servicio de Hades que sustituyen a los 108 Espectros en esa línea temporal.",
+    "golden-tribe": "Los guerreros de Astrea, diosa de la justicia, venidos de la Edad de Oro. Son los adversarios de la novela Golden Age.",
+    "golden-warriors": "Los guerreros dorados de Guardians of the Cosmos, la adaptación estadounidense planeada por Renaissance Atlantic en los años 90.",
+    "guardians": "Los Guardianes de StarStorm, el piloto estadounidense de acción real basado en Saint Seiya, de 1994.",
+    "anunnakis": "Divinidades de la antigua Mesopotamia, como Apsu y Enki, que empuñan armas ancestrales.",
+    "fairies": "Guerreros de la mitología celta ligados a Balor, que enfrentan a los Caballeros de Oro en los Gaiden de The Lost Canvas.",
+    "jaguars": "Guerreros aztecas de Tezcatlipoca, que visten los Nahuales en los Gaiden de The Lost Canvas.",
+    "jewels": "Guerreros de Garnet, que obtienen su poder de piedras preciosas, en los Gaiden de The Lost Canvas.",
+    "taonias": "Guerreros de China de los Gaiden de The Lost Canvas, que luchan con el poder de sus tatuajes.",
+    "legionaries": "Guerreros de los dioses de Egipto, liderados por Ra, que se cruzan con los Caballeros de Oro en Episodio G.",
+    "spirits": "Los guerreros de Némesis, diosa de la venganza, en Rerise of Poseidon. Visten las Shells y atacan la Tierra tras la guerra contra Hades.",
+    "nothing-servants": "Siervos de Lamech, el dios de la Nada, creados para el juego Saint Seiya Online. Su objetivo es borrar toda la existencia.",
+    "others": "Esquemas que no pertenecen a ningún ejército: personajes nunca publicados, prototipos de Kurumada y guerreros de otras series que inspiraron o fueron inspiradas por Saint Seiya."
+  },
   "classes": "Clases",
   "classic": "Clásico",
   "claw": "Garra",
@@ -156,6 +197,8 @@
   "coronaFirmianaFormerConstellation": "Constelación Antigua de Corona Firmiana",
   "coronaSaints": "Santos de la Corona del Sol",
   "coronacloth": "Armadura de la Corona del Sol",
+  "correlationDiagram": "Diagrama correlativo de las obras de Saint Seiya",
+  "correlationDiagramDescription": "Cómo cada manga, anime, película, libro y juego catalogado en el sitio se relaciona con el manga original de Masami Kurumada. Elige una obra para ver sus esquemas de armadura.",
   "corvusConstellation": "Constelación de Corvus",
   "cosmoSpecial": "Especial Cosmos",
   "countryNotFound": "Error: ¡País no encontrado!",
@@ -180,12 +223,14 @@
   "dark": "Oscura",
   "darkLightning": "Rayo Oscuro",
   "deadlyScythe": "Segadora Mortal",
+  "deity": "Divinidad",
   "delphinusConstellation": "Constelación de Delphinus",
   "deltaStar": "Estrella Delta",
   "deltotonFormerConstellation": "Constelación Antigua de Deltoton",
   "demontwindog": "Demonio Perro Gemelo",
   "dentaliumFormerConstellation": "Constelación Antigua de Dentalium",
   "diChineseConstellation": "Constelación China de Di",
+  "diagram": "Diagrama",
   "dimension": "Dimensión",
   "divine": "Divina",
   "divineJustice": "Justicia Divina",
@@ -201,6 +246,7 @@
   "ebony": "Ébano",
   "elektron": "Elektron",
   "encyclopedia": "Enciclopedia",
+  "encyclopediaTagline": "La enciclopedia de los esquemas de armaduras",
   "ephodosBattalion": "Batallón Éfodos",
   "episodeG": "Episodio G",
   "episodeG0Aiolos": "Episodio G: 0 - Aiolos",
@@ -208,6 +254,18 @@
   "episodeGRequiem": "Episodio G - Réquiem",
   "epsilonStar": "Estrella Épsilon",
   "equuleusConstellation": "Constelación de Equuleus",
+  "eraAfterHolyWar": "Después de la Guerra Santa",
+  "eraAfterHolyWarDescription": "Historias que siguen a la batalla contra Hades.",
+  "eraCurrent": "Era actual",
+  "eraCurrentDescription": "La era de Seiya de Pegaso.",
+  "eraMyth": "Era mitológica",
+  "eraMythDescription": "El origen de los dioses, los caballeros y las armaduras.",
+  "eraNewGeneration": "La nueva generación",
+  "eraNewGenerationDescription": "La era de Koga de Pegaso, décadas después de la era actual.",
+  "eraOtherUniverses": "Otros universos",
+  "eraOtherUniversesDescription": "Reinterpretaciones, juegos y productos fuera de la línea temporal principal.",
+  "eraPreviousHolyWar": "Era de la Guerra Santa anterior",
+  "eraPreviousHolyWarDescription": "La era de Tenma de Pegaso, hace más de 240 años.",
   "eridanusConstellation": "Constelación de Eridanus",
   "errorFetchingData": "Error al obtener datos:",
   "errorForbidden": "Prohibido",
@@ -230,9 +288,12 @@
   "fanart": "Fanart",
   "fangChineseConstellation": "Constelación China de Fang",
   "felisFormerConstellation": "Constelación Antigua de Felis",
+  "ficha": "Ficha",
+  "fightingSkills": "Habilidades de lucha",
   "finalEdition": "Edición Final",
   "fireAngel": "Ángel del Fuego",
   "firstClass": "Primera Clase",
+  "footerStatuesAlt": "Estatuas de Atenea y sus caballeros, del manga Saint Seiya",
   "fornaxConstellation": "Constelación de Fornax",
   "fourHeavenlyKingsOfMars": "Cuatro Reyes Celestiales de Marte",
   "fredericiHonoresFormerConstellation": "Constelación Antigua de Frederici Honores",
@@ -270,6 +331,7 @@
   "goldenTribe": "Tribu Dorada",
   "goldenWarriors": "Guerreros Dorados",
   "grigoris": "Grígoris",
+  "groupsCount": "Grupos",
   "grusConstellation": "Constelación de Grus",
   "gryphitesFormerConstellation": "Constelación Antigua de Gryphites",
   "guardians": "Guardianes",
@@ -281,6 +343,7 @@
   "heavenChapterOverture": "Capítulo del Cielo: Obertura",
   "heavenlyKing": "Rey Celestial",
   "hecatonchires": "Hecatónquiros",
+  "height": "Altura",
   "helheimChamberOfDead": "Helheim (Cámara de los Muertos)",
   "heraclesConstellation": "Constelación de Hércules",
   "highMartian": "Alto Marciano",
@@ -325,6 +388,7 @@
   "jyeshthaHinduConstellation": "Constelación Hindú de Jyeshtha",
   "kamui": "Kamui",
   "kangChineseConstellation": "Constelación China de Kang",
+  "kick": "Patada",
   "king": "Rey",
   "knightsOfTheZodiac": "Caballeros del Zodiaco",
   "krittikaHinduConstellation": "Constelación Hindú de Krittika",
@@ -414,14 +478,18 @@
   "omega": "Omega",
   "ophiuchusConstellation": "Constelación de Ofiuco",
   "orb": "Orbe",
+  "originalManga": "Manga original",
+  "originalWorkBy": "Obra original: Masami Kurumada · 28 volúmenes",
   "orionConstellation": "Constelación de Orión",
   "otherCharacters": "Otros Personajes",
   "otherTitans": "Otros Titanes",
   "otherVersions": "Otras Versiones",
+  "otherWorks": "Otros",
   "others": "Otros",
   "outsideStory": "Historia aparte",
   "pageTop": "Inicio de la página",
   "pallasite": "{count, plural, one {Palasita} other {Palasitas}}",
+  "pallasites": "{count, plural, one {Palasita} other {Palasitas}}",
   "patellaFormerConstellation": "Constelación Antigua de Patella",
   "pavoConstellation": "Constelación de Pavo",
   "pegasusConstellation": "Constelación de Pegaso",
@@ -448,8 +516,623 @@
   "primordial-gods": "Dioses Primordiales",
   "primordialGods": "Dioses Primordiales",
   "principal": "Director",
+  "profiles": {
+    "379": {
+      "birthplace": "Japón",
+      "training": "Grecia – Santuario",
+      "techniques": "Pegasus Ryusei-ken, Pegasus Suisei-ken, Pegasus Rolling Crusher",
+      "quote": "¡Su cosmos ardiente enciende la llama de los milagros del Caballero de Pegaso!",
+      "fighting": "Hábil para golpear al rival con puñetazos sucesivos gracias a su gran agilidad. A veces usa lanzamientos, pero su fuerte es el coraje: enfrenta a todo enemigo de frente.",
+      "bio": "Adoptado de niño por la Fundación Graad, fue enviado a Grecia y volvió como Caballero de Pegaso. Entró en la Guerra Galáctica para encontrar a su hermana Seika y despertó a su misión de proteger a Atenea. Su espíritu indestructible ya obró varios milagros."
+    },
+    "390": {
+      "birthplace": "Japón",
+      "training": "China – Cinco Picos de Rozan",
+      "techniques": "Rozan Shoryu-ha, Rozan Kouryu-ha, Rozan Ryu-hisho, Rozan Hyakuryu-ha",
+      "quote": "Por la justicia y la amistad... un caballero invencible que supera todos los obstáculos.",
+      "fighting": "Siempre termina en combates que superan sus límites, y no es raro verlo gravemente herido, ciego o sangrando. Entonces su cosmos crece aún más y derrota a enemigos poderosos.",
+      "bio": "Caballero de Bronce entrenado en los Cinco Picos de Rozan, en China. Serio y leal, no teme dar la vida por una causa justa. Perdió la vista dos veces, contra Algol y contra Krishna, y la recuperó milagrosamente."
+    },
+    "185": {
+      "birthplace": "Rusia",
+      "training": "Este de Siberia",
+      "techniques": "Diamond Dust, Aurora Execution, Kalitso, Kholodnyi Smerch",
+      "quote": "¡Danza, Cisne! Lleva el frío del cero absoluto sobre tus alas.",
+      "fighting": "Manipula el frío. Con Camus de Acuario como maestro, su capacidad se desarrolló mucho más allá de la de los Caballeros de Bronce.",
+      "bio": "Se hizo caballero en los glaciares del este de Siberia con Camus como maestro. Intenta ser racional, pero no logra abandonar su lado emotivo: su madre Natassia descansa en un barco hundido bajo el hielo."
+    },
+    "395": {
+      "birthplace": "Japón",
+      "training": "Isla de Andrómeda",
+      "techniques": "Nebula Storm, Nebula Stream, Thunder Wave, Nebula Chain, Rolling Defense, Spider Net, Casting Net, Spiral Duct, Boomerang Shoot, Wild Trap, Great Capture",
+      "quote": "Un pacífico Caballero de Atenea que esconde un poderoso cosmos.",
+      "fighting": "Maneja la Cadena de Andrómeda en toda situación. Posee uno de los mayores cosmos entre los Caballeros de Atenea, lo que le permite luchar incluso sin la cadena.",
+      "bio": "Siempre protegido por su hermano Ikki, sobrevivió contra todo pronóstico al entrenamiento en la Isla de Andrómeda. Pacífico, detesta las disputas, pero no duda en ofrecer su vida para salvar a otros."
+    },
+    "193": {
+      "birthplace": "Japón",
+      "training": "Pacífico Sur – Isla de la Reina Muerte (Death Queen Island)",
+      "techniques": "Houou Guenma-ken, Houyoku Tensho",
+      "quote": "¡El solitario pájaro inmortal que abandonó sus lágrimas y su bondad en el infierno!",
+      "fighting": "Posee una fuerza muy superior a la de un Caballero de Bronce y ha triunfado en innumerables batallas con el batir de sus alas. También usa técnicas psíquicas.",
+      "bio": "Hermano de Shun. En la Isla de la Reina Muerte vio morir a Esmeralda, su gran amor, y descubrió el secreto de su nacimiento; llegó a odiarlo todo. Tras enfrentarse a Seiya, reaparece siempre que sus hermanos están en peligro."
+    },
+    "166": {
+      "quote": "¡El amor y la piedad son inútiles! ¡El odio es la única fuente de fuerza!",
+      "bio": "Misterioso caballero que entrenó a Ikki en la Isla de la Reina Muerte. Creía que el odio es la verdadera fuente de fuerza y lo sembró en el corazón de su discípulo, que termina matándolo."
+    },
+    "207": {
+      "birthplace": "Samoa",
+      "training": "Isla de la Reina Muerte",
+      "techniques": "Death Queen Inferno",
+      "quote": "El señor de todo mal que gobierna la Isla de la Reina Muerte.",
+      "bio": "Comandaba a los Caballeros Negros en la Isla de la Reina Muerte. Se enfrentó a Ikki cuando este fue por la Armadura de Fénix y cayó ante el Puño Fantasma del Fénix."
+    },
+    "387": {
+      "birthplace": "Polonia",
+      "training": "Isla de la Reina Muerte",
+      "bio": "Lucha junto a su hermano ciego. Se conmueve con Shiryu, que arriesga su vida por sus amigos."
+    },
+    "519": {
+      "birthplace": "Turquía",
+      "training": "Isla de la Reina Muerte",
+      "techniques": "Black Fang Nebula",
+      "bio": "Hombre frío que golpea a Shun sin reparos aun cuando no puede defenderse. Maneja la Cadena Negra, que absorbe la vida del rival."
+    },
+    "227": {
+      "birthplace": "Israel",
+      "training": "Isla de la Reina Muerte",
+      "techniques": "Black Pegasus Ryusei-ken, Kokushi-ken",
+      "bio": "Su Meteoro Negro, también llamado Muerte Negra, envenena la sangre de la víctima y la mata lentamente."
+    },
+    "210": {
+      "birthplace": "Finlandia",
+      "training": "Isla de la Reina Muerte",
+      "techniques": "Black Blizzard",
+      "bio": "Manipula el hielo negro. Antes de morir usó sus últimas fuerzas para enviar a Ikki información sobre la técnica de Hyoga."
+    },
+    "202": {
+      "birthplace": "Japón",
+      "training": "Argelia – Orán",
+      "techniques": "Unicorn Gallop",
+      "quote": "¡El relincho del Unicornio resuena en el cielo estrellado!",
+      "bio": "Venció a Ban en la Guerra Galáctica y cayó ante Shun. Enamorado de Saori desde niño, volvió a Argelia a entrenar y reaparece en el Santuario para proteger a Atenea."
+    },
+    "55": {
+      "birthplace": "Japón",
+      "training": "Tanzania – Kilimanjaro",
+      "techniques": "Lionet Bomber",
+      "quote": "¡¡¡Un ardiente caballero con el entusiasmo de un león!!!",
+      "bio": "Uno de los huérfanos reclutados por la Fundación Graad. Volvió a Japón como Caballero de León Menor, perdió ante Jabu y retomó su entrenamiento en el Kilimanjaro."
+    },
+    "192": {
+      "birthplace": "Japón",
+      "training": "Finlandia – Lago Holtz",
+      "techniques": "Mellow Poison",
+      "quote": "¡Garras venenosas que nacen y renacen!",
+      "bio": "Sus movimientos sinuosos como los de una serpiente son su sello. Derrotado por Hyoga, volvió a Finlandia a entrenar; comandó a los soldados del Santuario ante el ejército de Hades."
+    },
+    "152": {
+      "birthplace": "Japón",
+      "training": "Canadá – Montañas Rocosas",
+      "techniques": "Hanging Bear",
+      "quote": "¡La fuerza bruta capaz de aplastar hasta gigantescos osos salvajes!",
+      "bio": "Rival de Seiya en el primer combate de la Guerra Galáctica. El más fuerte físicamente entre los Caballeros de Bronce, aplasta al rival con una presión de 1.900 kg."
+    },
+    "301": {
+      "birthplace": "Japón",
+      "training": "Liberia – Bomi Hills",
+      "techniques": "Dead Howling",
+      "quote": "¡El aullido del lobo rasga los cielos!",
+      "bio": "Ataca con golpes y retrocesos rápidos gracias a su agilidad. Desafió a Ikki en la arena y cayó de un solo golpe; después fue al Santuario con Jabu."
+    },
+    "215": {
+      "birthplace": "Etiopía",
+      "training": "Isla de Andrómeda",
+      "quote": "La pasión escondida bajo la máscara. ¡Su látigo golpea por amor...!",
+      "bio": "Amazona entrenada por Dédalo en la Isla de Andrómeda junto a Shun, a quien siempre cuidó. Para impedir que fuera a la batalla del Santuario, lo desafía e incluso se quita la máscara."
+    },
+    "230": {
+      "birthplace": "Tíbet",
+      "training": "Jamir",
+      "quote": "¿¡Sus poderes mentales y su lengua atrevida son mayores que los de un caballero!?",
+      "bio": "Niño que sirve a Mu en Jamir. Tiene telequinesis y teletransporte, y se cree que desciende del mismo pueblo que Mu y Shion, que sabe reparar armaduras."
+    },
+    "76": {
+      "birthplace": "Grecia",
+      "training": "Grecia – Santuario",
+      "quote": "El guerrero que partió al cielo en nombre de su amor...",
+      "bio": "Disputó con Seiya el derecho a vestir la Armadura de Pegaso. Rudo, pero enamorado en secreto de su maestra Shaina, sacrificó su vida para proteger a Seiya y liberar a Aiolia del Satán Imperial."
+    },
+    "571": {
+      "birthplace": "Siberia",
+      "bio": "Pequeño admirador de Hyoga, de la aldea de Kohoutek, en el este de Siberia. Llevó la Armadura del Cisne a Hyoga cuando era rehén en Blue Graad."
+    },
+    "139": {
+      "birthplace": "Blue Graad",
+      "techniques": "Blue Impulse",
+      "quote": "¡Un legendario guerrero de las tierras del norte!",
+      "bio": "Expulsado de Blue Graad, reunió hombres para formar a los Guerreros Azules. Resistente al frío, capturó a Hyoga con el Impulso Azul y mató a su propio padre antes de reconocer su error."
+    },
+    "140": {
+      "birthplace": "Blue Graad",
+      "bio": "Hija de Piotr, gobernador de Blue Graad. Ama a su padre y a su hermano Alexei y sufre por su violencia. Cuidó de Hyoga cuando estuvo prisionero; lleva el nombre de su madre."
+    },
+    "266": {
+      "birthplace": "Japón",
+      "training": "Grecia – Santuario",
+      "techniques": "Eagle Toe Flash, Ryusei-ken, Ku-en",
+      "quote": "Una misteriosa amazona que siempre cuida en secreto de Seiya.",
+      "fighting": "Los golpes de gran agilidad son su fuerte. Suple la falta de fuerza física con estrategia y precisión: detecta al instante los puntos débiles del enemigo y los alcanza con patadas.",
+      "bio": "Amazona de Plata que entrenó a Seiya hasta que se hizo caballero. Observadora y racional, ayuda a los Caballeros de Bronce siempre que lo necesitan y sube a Star Hill para desvelar el misterio del Patriarca."
+    },
+    "386": {
+      "birthplace": "Italia",
+      "training": "Grecia – Santuario",
+      "techniques": "Thunder Claw",
+      "quote": "El amor no correspondido es la cruz de esta amazona.",
+      "fighting": "Su arma principal son las garras afiladas, clavadas con precisión en el rival a la velocidad del sonido. Aprovecha su agilidad y ligereza.",
+      "bio": "Amazona que entrenó a Cassios. Quiso vengar la derrota de su discípulo, pero Seiya vio su rostro bajo la máscara y ella lo amó en secreto, hasta recibir por él el golpe de Aiolia."
+    },
+    "287": {
+      "birthplace": "Francia",
+      "training": "Francia – Costa Azul",
+      "techniques": "Marble Tripper",
+      "quote": "El bello asesino plateado.",
+      "bio": "Caballero de Plata que maneja torbellinos de aire capaces de sacudir el Monte Fuji. Se enorgullecía de no haber recibido jamás un rasguño, hasta toparse con la resistencia de Seiya."
+    },
+    "295": {
+      "birthplace": "Nueva Zelanda",
+      "training": "Nueva Zelanda",
+      "techniques": "Kaitos Spouting Bomber",
+      "quote": "¡La potencia de su puño iguala a las tormentas en alta mar!",
+      "bio": "Caballero de Plata que, con Asterión, cierra el paso a Seiya. Tortura a Marin para atraerlo, despierta su furia y cae ante el Meteoro y el Torbellino de Pegaso."
+    },
+    "42": {
+      "birthplace": "Dinamarca",
+      "training": "Austria – Montes Brocken",
+      "techniques": "Million Ghost Attack",
+      "quote": "¡La mirada espiritual del perro de caza que ve tu alma!",
+      "bio": "Caballero de Plata enviado a matar a Seiya. Lee la mente con la técnica del Satori y previó todos los ataques de Seiya, pero nada pudo cuando Marin vació su mente."
+    },
+    "50": {
+      "birthplace": "Irak",
+      "training": "Isla de Kentauros",
+      "techniques": "Fotia Roufihtra",
+      "quote": "¡El instinto asesino emergente ataca en forma de fuego demoníaco!",
+      "bio": "Caballero de Plata que llegó a Japón con Misty para asesinar a Seiya. Crea fuego con el cosmos a partir de la fricción del aire; fue derrotado por el hielo de Hyoga."
+    },
+    "205": {
+      "birthplace": "Inglaterra",
+      "training": "Inglaterra – Escocia",
+      "techniques": "Black Wing Shaft",
+      "quote": "¡Alas negras que cubren el cielo! Un asesino que surge entre las aves.",
+      "bio": "Su misión era secuestrar a Saori y recuperar la Armadura de Oro. Controla los cuervos y llega a inmovilizar a Seiya con la Pluma Negra, pero es derrotado por Ikki."
+    },
+    "18": {
+      "birthplace": "Arabia Saudita",
+      "training": "Australia",
+      "techniques": "Rhas Al-Ghûl Gorgoneion",
+      "quote": "Terrible poder de petrificación. El caballero que domina la cabeza del demonio.",
+      "bio": "Enviado a destruir el Coliseo Graad y capturar a Saori. Su Escudo de Medusa petrifica a quien lo mira; petrificó a Seiya y Shun, pero fue vencido por Shiryu, que se cegó para enfrentarlo."
+    },
+    "72": {
+      "birthplace": "Grecia",
+      "training": "Grecia – Santuario",
+      "techniques": "Saucer Attack",
+      "quote": "¡Nadie escapa de la persecución eterna de su disco!",
+      "bio": "Llegó a Japón con Algol por orden del Patriarca. Usa discos cargados de cosmos; intentó secuestrar a Saori y el Puño Fantasma del Fénix le destrozó la mente."
+    },
+    "96": {
+      "birthplace": "Italia",
+      "training": "Italia – Sicilia",
+      "quote": "¡La maza del infierno que despedaza hasta el hierro!",
+      "bio": "Enfrentó a Ikki junto a Capella y Algol para capturar a Saori. Su arma es una maza de hierro con cadenas; fue derrotado por la Cadena de Andrómeda de Shun."
+    },
+    "17": {
+      "birthplace": "África",
+      "training": "Uganda",
+      "techniques": "Kornephoros",
+      "quote": "¡¡¡Un destello en el brazo!!! El terrible gigante de fuerza descomunal.",
+      "bio": "Enviado a vigilar a Aiolia, que había venido a eliminar a Seiya. Posee la mayor fuerza física entre los Caballeros de Atenea, pero fue aniquilado por Seiya con la Armadura de Oro."
+    },
+    "103": {
+      "birthplace": "México",
+      "training": "México – Altiplano",
+      "techniques": "Dead End Fly",
+      "quote": "¡El zumbido de la mosca trae la muerte!",
+      "bio": "Vigilaba a Aiolia junto con Algethi. Prefiere los golpes aéreos; intentó vengar a sus compañeros, pero no pudo con Seiya vestido con la Armadura de Oro."
+    },
+    "401": {
+      "birthplace": "Alemania Oriental",
+      "training": "Santuario – Grecia",
+      "quote": "¡Los colmillos del gran perro no dejan escapar al enemigo!",
+      "bio": "Uno de los enviados del Santuario para matar a Seiya, a quien consideraba un traidor. Como Dio, cayó por un golpe de Seiya con la Armadura de Oro."
+    },
+    "344": {
+      "birthplace": "Libia",
+      "training": "Egipto – Tebas",
+      "techniques": "Phantom Arrow",
+      "quote": "¡Una flecha certera que ataca a la diosa Atenea!",
+      "bio": "Ataca a Saori en cuanto llega al Santuario. Entre miles de flechas fantasma, alcanza a Atenea con una flecha de oro que solo el Patriarca puede quitar y que mata en doce horas."
+    },
+    "476": {
+      "birthplace": "Argentina",
+      "training": "Etiopía – Isla de Andrómeda",
+      "quote": "Un maestro dedicado, siempre atento y preocupado por Shun.",
+      "fighting": "No hay golpe que no pueda dar. Guerrero hábil, usa todo tipo de ataques y conoce bien las habilidades de las demás armaduras.",
+      "bio": "Caballero de Plata que entrenó a Shun y June en la Isla de Andrómeda. Honesto y respetado, desconfió del Patriarca e ignoró sus llamados; por eso Afrodita fue enviado a matarlo."
+    },
+    "318": {
+      "birthplace": "Grecia",
+      "training": "Grecia – Santuario",
+      "techniques": "Stringer Nocturne, Stringer Fine, Death Trip Serenade",
+      "quote": "El sonido de su lira son tristes acordes de amor.",
+      "fighting": "No usa el combate cuerpo a cuerpo: prefiere atacar con la lira. El sonido de sus cuerdas paraliza al enemigo y hiere su mente; su técnica de sueño alcanza hasta a los dioses.",
+      "bio": "Legendario Caballero de Plata cuya fuerza se decía superior a la de los Caballeros de Oro. Bajó al Inframundo por su amada Eurídice y allí se quedó por voluntad propia, hasta que Seiya lo convence de volver a luchar por Atenea."
+    },
+    "296": {
+      "birthplace": "Tíbet",
+      "training": "Jamir",
+      "techniques": "Crystal Wall, Stardust Revolution, Starlight Extinction, Psicoquinesis",
+      "quote": "El misterio de sus ojos es la mirada de la justicia fija en la verdad.",
+      "fighting": "Conocido como uno de los caballeros más fuertes, su poder real siempre estuvo envuelto en misterio. Sus técnicas mezclan fuerza y poder psíquico, heredados de su maestro Shion.",
+      "bio": "Caballero de Oro que protege la Casa de Aries y el único capaz de restaurar armaduras. Desconfiando del Patriarca, se alejó del Santuario y vivió en Jamir, sin dejar de cumplir su deber."
+    },
+    "15": {
+      "birthplace": "Brasil",
+      "training": "Brasil",
+      "techniques": "Great Horn",
+      "quote": "¡El bravo toro dorado que levanta un muro de hierro!",
+      "fighting": "Destaca por su enorme fuerza física, pero también es ágil pese a su tamaño. Usa una técnica parecida al iai, el desenvaine rápido de la espada.",
+      "bio": "Caballero de Oro de la Casa de Tauro, de resistencia fuera de lo común y carácter franco. Dejó pasar a Seiya tras perder un cuerno; murió heroicamente frente a Niobe de Deep."
+    },
+    "97": {
+      "birthplace": "Italia",
+      "training": "Sicilia",
+      "techniques": "Sekishiki Meikai-ha",
+      "quote": "¡Luchar es su vida! ¡Matar es su alegría!",
+      "fighting": "Usa golpes directos sobre la mente del rival y lo envía a la entrada del Inframundo. Puede ir y venir entre ambos mundos conservando su condición humana.",
+      "bio": "Caballero de Oro de la Casa de Cáncer, cuyas paredes muestran los rostros de sus víctimas. Para él la fuerza es la justicia; abandonado por su armadura, muere ante Shiryu y vuelve como Espectro."
+    },
+    "370": {
+      "birthplace": "Grecia",
+      "training": "Grecia – Santuario",
+      "techniques": "Galaxian Explosion, Another Dimension, Guenrou Maou-ken",
+      "quote": "¡El traidor del Santuario entre el bien y el mal!",
+      "fighting": "Uno de los guerreros más hábiles entre los Caballeros de Oro. Además de su gran poder de ataque físico, usa golpes psíquicos que manipulan la mente del enemigo.",
+      "bio": "Considerado el sucesor natural del Patriarca, ocultaba una doble personalidad. Asesinó a Shion, usurpó su puesto trece años e intentó matar a Atenea; purificado, se quitó la vida."
+    },
+    "10": {
+      "birthplace": "Grecia",
+      "training": "Grecia – Santuario",
+      "techniques": "Lightning Plasma, Lightning Bolt",
+      "quote": "¡El héroe valiente como un león! ¡Siempre luchando por Atenea!",
+      "fighting": "Usa las técnicas más tradicionales de los Caballeros de Atenea: básicamente golpes de puño, pero el puñetazo a la velocidad de la luz es mortal.",
+      "bio": "Hermano de Aiolos. Para limpiar el nombre de su familia juró fidelidad al Patriarca, pero su corazón puro lo hizo uno de los primeros Caballeros de Oro en reconocer a Atenea. Contra Hades fue la fuerza central del Santuario."
+    },
+    "381": {
+      "birthplace": "India",
+      "training": "India – Ganges",
+      "techniques": "Tembu Horin, Rikudo Rinne, Tenma Koufuku, Kahn, Tenkuuhaja Chimimoryo",
+      "quote": "¡El hombre más cercano a Dios! ¡El mundo del vacío es una invitación a la muerte!",
+      "fighting": "Posee el mayor cosmos entre los Caballeros de Atenea, hasta ser llamado el hombre más cercano a Dios. Todas sus técnicas tienen un poder destructivo fuera de lo común.",
+      "bio": "Caballero de Oro de la Casa de Virgo, considerado la reencarnación de Buda. Ve la verdad tras las apariencias. Se sometió a la Exclamación de Atenea de Saga, Shura y Camus para acompañar a Atenea al Inframundo."
+    },
+    "106": {
+      "birthplace": "China",
+      "training": "China – Cinco Picos de Rozan",
+      "techniques": "Rozan Shoryu-ha, Rozan Hyakuryu-ha",
+      "quote": "¡¡¡El legendario caballero sobre los Cinco Picos de Rozan!!!",
+      "fighting": "Superviviente de la última Guerra Santa, se mantuvo vivo gracias al Misopethamenos, técnica de envejecimiento retardado otorgada por Atenea. Contra Hades recuperó su forma original y mostró toda su capacidad.",
+      "bio": "Luchó hace 243 años junto a Shion. Desde entonces vigila, en los Cinco Picos de Rozan, la torre donde están sellados los Espectros de Hades, y fue el maestro de Shiryu."
+    },
+    "279": {
+      "birthplace": "Grecia",
+      "training": "Grecia – Isla de Milos",
+      "techniques": "Restriction, Scarlet Needle",
+      "quote": "¡Sus dedos no dejan escapar ningún mal!",
+      "fighting": "La precisión de sus golpes impresiona: perfora con el dedo el punto exacto que elige. La Aguja Escarlata, clavada en un centro nervioso, duele como la picadura de un escorpión.",
+      "bio": "Caballero de Oro de la Casa de Escorpio, orgulloso e implacable con los enemigos. Luchó contra Hyoga y terminó salvándole la vida; después aceptó a Kanon como compañero tras probarlo con la Aguja Escarlata."
+    },
+    "11": {
+      "birthplace": "Grecia",
+      "training": "Grecia – Santuario",
+      "quote": "¡¡¡Su fidelidad protege a Atenea hasta hoy!!!",
+      "fighting": "Admirado por todos tanto como Saga, era el otro candidato a Patriarca. Además de su habilidad en combate tenía un carácter excelente; sus técnicas secretas hoy son leyenda.",
+      "bio": "Hace trece años salvó a la bebé Atenea del Patriarca y la entregó, con la Armadura de Sagitario, a Mitsumasa Kido antes de morir. Tenido por traidor, su alma sigue guiando la armadura y ayudando a Seiya en los momentos críticos."
+    },
+    "396": {
+      "birthplace": "España",
+      "training": "España – Pirineos",
+      "techniques": "Excalibur, Jumping Stones",
+      "quote": "¡No hay nada que la espada sagrada de su brazo no pueda atravesar!",
+      "fighting": "Lleva el poder de la espada sagrada en el brazo, capaz de cortar hasta armaduras, y también es hábil con las piernas. Un caballero de excelente estilo de lucha.",
+      "bio": "Caballero de Oro de la Casa de Capricornio. Creía que la fuerza podía convertir el mal en justicia; ante Shiryu comprende su error y al final le salva la vida entregándole su armadura y Excalibur."
+    },
+    "71": {
+      "birthplace": "Francia",
+      "training": "Siberia",
+      "techniques": "Aurora Execution, Freezing Coffin",
+      "quote": "¡¡¡Un alma cálida escondida tras el frío eterno!!!",
+      "fighting": "Perfeccionó todas las técnicas de lucha con el hielo. Tiene una visión general de cualquier situación y elige siempre la estrategia más adecuada.",
+      "bio": "Caballero de Oro de la Casa de Acuario, maestro de Hyoga en Siberia. Obligado a enfrentar a su discípulo, le enseñó en combate el cero absoluto y dio su vida para que dominara la Ejecución Aurora."
+    },
+    "27": {
+      "birthplace": "Suecia",
+      "training": "Groenlandia",
+      "techniques": "Bloody Rose, Piranhan Rose, Royal Demon Rose",
+      "quote": "Las bellas rosas son una invitación a la muerte. ¡¡¡La última fortaleza que protege al Patriarca!!!",
+      "fighting": "La rosa roja arrebata los sentidos, la negra despedaza todo a su paso y la blanca absorbe la sangre de la víctima. Su cosmos aprovecha las características de las rosas para el combate.",
+      "bio": "Protector de la última casa del zodíaco. Creía que solo un poder supremo traería paz y orden, aunque ese poder fuera del mal; por eso obedeció al Patriarca y mató a Dédalo, maestro de Shun."
+    },
+    "389": {
+      "birthplace": "Tíbet",
+      "techniques": "Crystal Wall, Stardust Revolution",
+      "quote": "¡¡¡Enfrenta una Guerra Santa más, sin importar que su nombre sea deshonrado!!!",
+      "fighting": "Ser uno de los pocos supervivientes de la última y más sangrienta Guerra Santa muestra lo hábil que es. Sin la desventaja de la edad, Saga probablemente no lo habría matado.",
+      "bio": "Sobrevivió con Dohko a la Guerra Santa de hace 243 años y se convirtió en Patriarca. Asesinado por Saga, volvió rejuvenecido como Espectro para llevar en secreto a Atenea hasta Hades. Fue el maestro de Mu."
+    },
+    "374": {
+      "birthplace": "Grecia – Santuario",
+      "training": "No tuvo",
+      "quote": "¡La noble diosa! ¡Su amor extermina el mal y salva al mundo!",
+      "bio": "Diosa que reencarna cada pocos siglos para impedir que el mal domine el mundo. Entregada por Aiolos a Mitsumasa Kido, heredó la Fundación Graad. Su cosmos cura a caballeros moribundos y su sangre despierta el poder de las armaduras."
+    },
+    "52": {
+      "birthplace": "Canadá",
+      "techniques": "Rising Billows, God Breath",
+      "quote": "¡El dueño del soplo divino capaz de repeler cualquier golpe enemigo!",
+      "fighting": "Maneja corrientes de aire: levanta al rival con un soplo o crea muros de aire para protegerse. Los demás Generales Marinos admiraban esas técnicas como divinas.",
+      "bio": "General Marino del Pilar del Pacífico Norte. Tiene el nivel de un Caballero de Oro, pero nunca había enfrentado a alguien más fuerte; Seiya, siempre ante rivales superiores, decidió así el combate."
+    },
+    "404": {
+      "birthplace": "Austria",
+      "techniques": "Dead End Symphony, Dead End Climax",
+      "quote": "El sonido de su flauta son bellos y tristes acordes de muerte.",
+      "fighting": "No usa técnica corporal ni arma: bastan el sonido de su flauta y su talento musical. La melodía entra en la mente del rival y destruye su cerebro.",
+      "bio": "General Marino del Pilar del Atlántico Sur, capaz de acorralar incluso a Aldebarán. De corazón puro, creía en la utopía de Poseidón; al descubrir el engaño, pasó a ayudar a las víctimas de las inundaciones junto a Julian."
+    },
+    "236": {
+      "birthplace": "Ceilán",
+      "techniques": "Flashing Lancer, Maha Roshini",
+      "quote": "¡No hay nada que su lanza dorada no atraviese!",
+      "fighting": "Su golpe favorito es alcanzar a los enemigos con la lanza. Sin ella su poder no disminuye: libera sus chakras y crea muros protectores invisibles.",
+      "bio": "General Marino del Pilar del Océano Índico. Místico, libera la energía Kundalini por sus chakras. Acorraló a Shiryu, pero fue vencido cuando Excalibur cortó sus chakras."
+    },
+    "195": {
+      "birthplace": "Isla San Félix",
+      "techniques": "Big Tornado, Queen Bee's Stinger, Eagle Clutch, Serpent Strangler, Wolf's Fang, Vampire Inhale, Grizzly Slap",
+      "quote": "¡La encarnación del monstruo marino que alberga a las seis bestias demoníacas!",
+      "fighting": "Usa golpes inspirados en las cinco bestias y el insecto que alberga su Escama, eligiendo cada uno según el enemigo.",
+      "bio": "General Marino del Pilar del Pacífico Sur. La variedad de golpes de Escila asustó a Shun, pero la Cadena de Andrómeda y la Tormenta Nebular lo vencieron; se lanzó ante su pilar para protegerlo con su vida."
+    },
+    "224": {
+      "birthplace": "Portugal",
+      "techniques": "Salamander Shock",
+      "quote": "Un imperdonable demonio de las aguas que juega con el amor en el corazón de las personas.",
+      "fighting": "Es una de las presencias más amenazantes entre los Generales, no por su habilidad sino porque no mide consecuencias: engaña al rival y lo derriba de un solo golpe.",
+      "bio": "General Marino del Pilar del Océano Antártico. Lee la mente y adopta la forma de quien más ama su víctima. Derribó a Seiya, Hyoga y Shun, pero no logró engañar a Ikki."
+    },
+    "197": {
+      "birthplace": "Finlandia",
+      "training": "Siberia",
+      "techniques": "Aurora Borealis",
+      "quote": "Un general del hielo, racional y grandioso.",
+      "fighting": "Discípulo de Camus en la misma época que Hyoga, maneja el frío tan bien como él. En el entrenamiento se le consideraba digno de ser Caballero de Atenea.",
+      "bio": "General Marino del Pilar del Océano Ártico. Desapareció en una corriente al salvar la vida de Hyoga y fue rescatado por Poseidón. Creía que había que destruirlo todo para salvar la Tierra."
+    },
+    "221": {
+      "birthplace": "Grecia",
+      "techniques": "Galaxian Explosion, Another Dimension, Golden Triangle",
+      "quote": "¡El usurpador del fondo del mar, que engaña hasta a los dioses!",
+      "fighting": "Como su gemelo Saga, usa técnicas que manipulan la mente y el espacio. Sabe lanzar al rival a otra dimensión o curvar las dimensiones.",
+      "bio": "Gemelo de Saga, encerrado por él en el Cabo Sunion. Liberó el alma de Poseidón y se hizo pasar por General del Dragón Marino para dominar tierra y mar. Redimido, sucedió a su hermano como Caballero de Géminis."
+    },
+    "214": {
+      "birthplace": "Grecia",
+      "quote": "¡El Emperador de los Mares que engulle la faz de la Tierra!",
+      "bio": "Encarnación de Poseidón, que siempre renace en la familia Solo, potencia del comercio marítimo. Despertado por accidente por Kanon, planeaba una utopía tras barrer a la humanidad con un diluvio."
+    },
+    "432": {
+      "birthplace": "Dinamarca",
+      "quote": "La invitación de la sirena a la batalla submarina... una dulce sierva del Emperador de los Mares.",
+      "fighting": "Confunde al rival con movimientos rápidos, adquiridos como agente secreta. Su función principal es la de mensajera, por eso no tiene muchas habilidades de lucha.",
+      "bio": "Apareció ante Julian Solo en su 16.º cumpleaños para despertarlo como Emperador de los Mares. Fiel hasta el final, dio su vida para llevarlo a salvo a tierra cuando el Templo Submarino se derrumbó."
+    },
+    "268": {
+      "birthplace": "Malasia",
+      "training": "No tuvo",
+      "techniques": "Big Fart, Little Vert",
+      "quote": "El silencio es la regla. Un pío y despídete.",
+      "bio": "Soldado raso del Inframundo, guía del Tribunal en la 1.ª Prisión. Llevó a Seiya y Shun hasta Lune, que lo ejecutó por hacer ruido."
+    },
+    "304": {
+      "birthplace": "Bolivia",
+      "training": "No tuvo",
+      "techniques": "Deep Fragrance, Dead Perfume",
+      "quote": "La fragancia demoníaca que llena el ambiente.",
+      "bio": "Espectro que invadió el Santuario por orden de Radamanthys. El aroma de su Sapuris anestesia el sistema nervioso; derrotó a Aldebarán, pero quedó herido de muerte."
+    },
+    "472": {
+      "birthplace": "Camboya",
+      "training": "No tuvo",
+      "techniques": "Jumping Smash",
+      "quote": "Sapo venenoso de armadura negra que aúlla en la oscuridad.",
+      "bio": "Espectro traicionero y adulador, subordinado de Radamanthys. Por haber maltratado a Camus fue aplastado por Hyoga con la Ejecución Aurora."
+    },
+    "300": {
+      "birthplace": "Australia",
+      "training": "No tuvo",
+      "techniques": "Ugly Eruption, Silky Thread",
+      "quote": "Un demonio en metamorfosis. La bella mariposa que invita al Inframundo.",
+      "bio": "Misterioso Espectro que se hace más fuerte con cada metamorfosis. Guerrero honorable, desafió a Mu a un duelo al invadir el Santuario."
+    },
+    "449": {
+      "birthplace": "Chipre",
+      "training": "No tuvo",
+      "techniques": "Greed The Live, Sweet Chocolate",
+      "quote": "Las alas del pájaro demoníaco que apagan las llamas de la vida.",
+      "bio": "Subordinado directo de Radamanthys, a quien juró fidelidad eterna. Intentó matar a Seiya en el Cocito para robar la Armadura de Atenea y murió a sus manos."
+    },
+    "158": {
+      "birthplace": "Yugoslavia",
+      "training": "No tuvo",
+      "techniques": "Giant Hold, Big Knuckle",
+      "quote": "Su único ojo tiene el poder de ver la verdad...",
+      "bio": "Uno de los Espectros que entraron al Santuario por orden de Radamanthys. Descubrió pronto el disfraz de Saga, mostrando inteligencia además de fuerza bruta; cayó ante Shaka."
+    },
+    "241": {
+      "birthplace": "Laos",
+      "training": "No tuvo",
+      "techniques": "Worm's Bind, Roar Blood",
+      "quote": "¡Los tentáculos arrastran al enemigo a las profundidades de la tierra!",
+      "bio": "Excava la tierra a gran velocidad y ataca con tentáculos que surgen bajo los pies del rival. Llegó a atrapar a Aiolia, pero fue derrotado por el Plasma Relámpago."
+    },
+    "161": {
+      "birthplace": "Polonia",
+      "training": "No tuvo",
+      "techniques": "Grand Axe Crusher",
+      "quote": "¡El golpe de hacha con el mayor poder de destrucción jamás visto!",
+      "bio": "Uno de los Espectros más fuertes bajo Radamanthys, especialista en el cuerpo a cuerpo. Intentó impedir el paso a los Campos Elíseos y cayó ante los Cien Dragones de Rozan."
+    },
+    "347": {
+      "birthplace": "Alemania – Friburgo (Selva Negra)",
+      "training": "No tuvo",
+      "techniques": "Blood Flower Scissors",
+      "quote": "¡La flor maligna que nace en la guillotina tiene una insaciable sed de sangre...!",
+      "bio": "Subordinado directo de Radamanthys, como Gordon. Su Guillotina de la Flor Sangrienta forma una cuchilla sobre la cabeza del enemigo; intentó detener a Shiryu."
+    },
+    "418": {
+      "birthplace": "Bélgica",
+      "training": "No tuvo",
+      "techniques": "Annihilation Flap",
+      "quote": "¡El huracán descontrolado causado por el pájaro demoníaco Basilisco!",
+      "bio": "Enfrentó a Seiya y sus compañeros junto a Gordon y Queen. Considerado uno de los mejores guerreros de Hades, no tuvo opción ante el cosmos máximo de Shiryu."
+    },
+    "79": {
+      "birthplace": "Italia – Nápoles",
+      "training": "No tuvo",
+      "techniques": "Rolling Oar, Eddying Current Crusher",
+      "quote": "Guardián del río entre la vida y la muerte. El infierno depende de su precio.",
+      "bio": "Barquero del río Aqueronte, que separa a los vivos del Inframundo. Avaro pero capaz de lealtad, se conmueve con el corazón puro de Shun; lucha con Seiya y desaparece en el fondo del río."
+    },
+    "333": {
+      "birthplace": "Egipto",
+      "training": "No tuvo",
+      "techniques": "Balance of Curse, Kiss in the Darkness",
+      "quote": "El arpista del demonio que crea melodías malditas.",
+      "bio": "Guardián de la 2.ª Prisión, donde vive con el can Cerbero. Casi mató a Seiya y Shun con su arpa demoníaca y fue derrotado por Orfeo."
+    },
+    "200": {
+      "birthplace": "Antigua Unión Soviética – Poblado de Evenk",
+      "training": "No tuvo",
+      "techniques": "Greatest the Perestroika",
+      "quote": "¡El brazo fuerte en acción! El guerrero más fuerte del Inframundo.",
+      "bio": "Guardián de la 3.ª Prisión, el de mayor fuerza entre los Espectros. Resistente a los golpes, no soportó el cero absoluto de Hyoga y cayó antes de decir su nombre."
+    },
+    "261": {
+      "birthplace": "Noruega",
+      "training": "No tuvo",
+      "techniques": "Fire Whip, Reincarnation",
+      "quote": "¿Culpable o inocente? El juez del infierno que respeta el silencio.",
+      "bio": "Preside el Tribunal de la 1.ª Prisión, donde juzga los pecados de los muertos. Aprecia el silencio por encima de todo; acorraló a Seiya y Shun y fue muerto por Kanon."
+    },
+    "361": {
+      "birthplace": "Madagascar",
+      "training": "No tuvo",
+      "techniques": "Rolling Bomber Stone",
+      "quote": "¡Un guerrero poderoso que lanza enormes rocas con su poder mental!",
+      "bio": "Guardián de la 3.ª Prisión, de fuerza comparable a la de Iván. Su golpe favorito es lanzar grandes rocas; fue derrotado en un parpadeo por Shiryu."
+    },
+    "334": {
+      "birthplace": "Sudáfrica – Región del río Orange",
+      "training": "No tuvo",
+      "techniques": "Howling Inferno",
+      "quote": "¡El aullido de la fiera llama a la muerte! El leal asesino del infierno.",
+      "bio": "Guardián de la 4.ª Prisión, el Pantano de las Tinieblas. Prefiere la técnica a la fuerza bruta; derribó a Shiryu y Hyoga, pero fue muerto por Kanon."
+    },
+    "90": {
+      "birthplace": "Cuba",
+      "training": "No tuvo",
+      "techniques": "Blood Spray, Death Messenger",
+      "quote": "El misterioso guerrero enmascarado: ¿¡cuál es su verdadera identidad!?",
+      "bio": "Uno de los Espectros que entraron al Santuario con Giganto. Fue muerto por Saga, que se apoderó de su Sapuris de rostro cubierto para burlar la vigilancia de los demás."
+    },
+    "411": {
+      "birthplace": "Australia",
+      "training": "No tuvo",
+      "techniques": "Big Wall, Stand by Me",
+      "quote": "¡El escarabajo de la muerte, con el mayor cuerpo del Inframundo!",
+      "bio": "Guardián de la 5.ª Prisión, el Infierno de las Tumbas de Fuego. El de mayor físico entre los Espectros; frente a Kanon cayó antes de mostrar su técnica secreta."
+    },
+    "310": {
+      "birthplace": "Dinamarca",
+      "training": "No tuvo",
+      "techniques": "Eye of Charge, Lock the Bay",
+      "bio": "Uno de los Espectros que invadieron el Santuario, siempre junto a Mills. Como Cube, fue derrotado en un instante y le quitaron la Sapuris."
+    },
+    "278": {
+      "birthplace": "Irlanda",
+      "training": "No tuvo",
+      "techniques": "Natural Teller, Earthquake Mixer",
+      "bio": "Su misión era acabar con el Santuario tras el asesinato de Atenea. Tuvo la mala suerte de ir en la retaguardia: fue atacado por Shura y perdió su armadura, como Ochs."
+    },
+    "355": {
+      "birthplace": "Inglaterra – Islas Feroe",
+      "training": "No tuvo",
+      "techniques": "Greatest Caution",
+      "quote": "Las alas negras son una invitación a la muerte. El dragón alado que comanda el Inframundo.",
+      "fighting": "El golpe de su puño derecho noquea hasta a un Caballero de Oro. Solo uno de los Tres Jueces podría someter al enemigo sin darle ocasión de responder.",
+      "bio": "Uno de los Tres Jueces del Inframundo. Contrariando a Pandora, envió asesinos al Santuario; actúa por una intuición forjada en años de batalla. Acabó hecho polvo en el cielo del infierno, arrastrado por el ataque suicida de Kanon."
+    },
+    "282": {
+      "birthplace": "Noruega – Oslo",
+      "training": "No tuvo",
+      "techniques": "Cosmic Marionation",
+      "quote": "Una sombra siniestra que se acerca... un maestro de marionetas que manipula tu vida.",
+      "fighting": "Tiene habilidades psíquicas que le permiten luchar sin usar los puños, aunque su puñetazo puede despedazar hasta la barrera de hielo de Hyoga.",
+      "bio": "Uno de los Tres Jueces, tranquilo y racional, siempre calculando el siguiente paso. Único superviviente de los tres, intentó impedir el paso a los Campos Elíseos y fue tragado por el espacio entre dimensiones."
+    },
+    "9": {
+      "birthplace": "Nepal",
+      "training": "No tuvo",
+      "techniques": "Garuda Flap, Galactica Illusion",
+      "quote": "¡La garra de Garuda ataca! Un guerrero divino que comanda el Inframundo.",
+      "fighting": "Puede amenazar con golpes de mano, pero prefiere los lanzamientos, que aprovechan la flexibilidad y el impulso de su cuerpo.",
+      "bio": "Uno de los Tres Jueces, quizá el de mejor habilidad de combate. Acorraló a Ikki con su agilidad, pero, descubierto el secreto de su técnica, cayó ante las Alas del Fénix."
+    },
+    "325": {
+      "birthplace": "Alemania – Turingia",
+      "training": "No tuvo",
+      "techniques": "No tuvo",
+      "quote": "Una bruja hundida en las tinieblas, al servicio de un triste destino.",
+      "bio": "Hermana de Hades en esta vida. Una chica común elegida por Thanatos e Hypnos, recibió el poder de comandar a los 108 Espectros. Al ver a Seiya y los caballeros comprendió su error y Thanatos la mató por ayudar a Ikki."
+    },
+    "188": {
+      "training": "No tuvo",
+      "techniques": "Eternal Drowsiness",
+      "quote": "Silencioso dios demoníaco que invita a los humanos a un sueño más profundo que la muerte.",
+      "fighting": "Quita la sensación de dolor y debilita poco a poco a la víctima, llevándola a un sueño profundo del que nunca despierta. También tiene muchas habilidades como guerrero.",
+      "bio": "Dios de ojos y cabello dorados que vive en los Campos Elíseos. Asesor directo de Hades junto a Thanatos, manipulaba a Pandora y a los Espectros. Desprecia a los humanos sin subestimarlos; fue derrotado por Shiryu con la Armadura Divina."
+    },
+    "427": {
+      "training": "No tuvo",
+      "techniques": "Terrible Providence",
+      "quote": "¡La muerte para todos los que lo contrarían! Un dios demoníaco resucitado de la mitología.",
+      "fighting": "Usa golpes que revientan el cuerpo del rival en un instante. La sola visión del golpe basta para acabar con la mente del adversario.",
+      "bio": "Dios de la muerte de ojos y cabello plateados, gemelo de Hypnos, más impaciente y explosivo. Derribó a los cinco Caballeros de Bronce en los Campos Elíseos, pero fue vencido por Seiya con la Armadura Divina."
+    },
+    "168": {
+      "training": "No tuvo",
+      "techniques": "Greatest Eclipse",
+      "bio": "Señor de las Tinieblas. En cada despertar su espíritu elige el cuerpo del humano de corazón más puro de la época; esta vez, Shun. Su verdadero cuerpo duerme en los Campos Elíseos y su Sapuris es una barrera casi absoluta."
+    }
+  },
   "psalteriumGeorgiiFormerConstellation": "Constelación Antigua de Psalterium Georgii",
+  "psychicBlows": "Golpes psíquicos",
   "punarvasuHinduConstellation": "Constelación Hindú de Punarvasu",
+  "punch": "Puño",
   "puppisConstellation": "Constelación de Puppis",
   "purvaAshadhaHinduConstellation": "Constelación Hindú de Purva Ashadha",
   "purvaBhadrapadaHinduConstellation": "Constelación Hindú de Purva Bhadrapada",
@@ -465,6 +1148,32 @@
   "rank": "Rango",
   "rebirthTwo": "Saint Seiya: Rebirth 2",
   "reincarnation": "Reencarnación",
+  "relActionFigures": "Figuras coleccionables",
+  "relAfterHades": "Historia tras la saga de Hades",
+  "relAnimation": "Animación",
+  "relAudioDrama": "Drama de audio",
+  "relBetweenSagas": "Entre las sagas",
+  "relCgRetelling": "Reinterpretación en CG",
+  "relDecadesLater": "Varias décadas después",
+  "relFallenGoldSaints": "Caballeros de Oro caídos en la Saga de Hades",
+  "relGame": "Juego",
+  "relGuideBook": "Guía oficial del manga",
+  "relLegitimateSequel": "Secuela legítima",
+  "relLiveAction": "Adaptación con actores",
+  "relMovie": "Película",
+  "relNeverReleased": "Material nunca publicado",
+  "relNovel": "Novela",
+  "relOriginalWork": "Obra original",
+  "relOrigins": "Orígenes",
+  "relOva": "OVA",
+  "relParallelStory": "Historia paralela",
+  "relRevisedEdition": "Edición revisada",
+  "relSameSettingOtherStory": "Otra historia de la misma guerra",
+  "relSideStory": "Historia paralela corta",
+  "relSpinOff": "Derivado",
+  "relWesternAdaptation": "Adaptación occidental",
+  "relYearsBefore": "Algunos años antes",
+  "relYearsLater": "Años después",
   "representative": "Representante",
   "reriseOfPoseidon": "Resurgimiento de Poseidón",
   "ressurectedMariners": "Marineros Resucitados",
@@ -479,7 +1188,10 @@
   "rohiniHinduConstellation": "Constelación Hindú de Rohini",
   "rosaFormerConstellation": "Constelación Antigua de Rosa",
   "sacredsword": "Espada Sagrada",
+  "sagaHades": "Saga de Hades",
+  "sagaPoseidon": "Saga de Poseidón",
   "sagaResageOfAmbition": "¡Saga! Presagio de Ambición",
+  "sagaSanctuary": "Saga de las 12 Casas",
   "sagittaAustralisFormerConstellation": "Constelación Antigua de Sagitta Australis",
   "sagittaConstellation": "Constelación de Sagitta",
   "sagittariusConstellation": "Constelación de Sagitario",
@@ -497,12 +1209,15 @@
   "sceptrumBrandenburgicumFormerConstellation": "Constelación Antigua de Sceptrum Brandenburgicum",
   "sceptrumEtManusIustitiaeFormerConstellation": "Constelación Antigua de Sceptrum Et Manus Iustitiae",
   "schemeBy": "Esquema por",
+  "schemeDiagram": "Diagrama de las piezas y colocación de la armadura",
+  "schemesCount": "Esquemas en el sitio",
   "sciurusVolansFormerConstellation": "Constelación Antigua de Sciurus Volans",
   "scorpiusConstellation": "Constelación de Escorpio",
   "sculptorConstellation": "Constelación de Sculptor",
   "scutumConstellation": "Constelación de Scutum",
   "search": "Buscar",
   "secondClass": "Segunda Clase",
+  "secretTechniques": "Técnicas secretas",
   "select": "Seleccionar",
   "series": "Serie",
   "serpensConstellation": "Constelación de Serpens",
@@ -525,6 +1240,7 @@
   "soldiers": "Soldados",
   "soma": "Soma",
   "soulOfGold": "Alma de Oro",
+  "sourceTaizen": "Ficha: Enciclopedia Taizen, p. {page}",
   "spear": "Lanza",
   "specters": "Espectros",
   "spirits": "Espíritus",
@@ -642,11 +1358,13 @@
   "theLostCanvasGaiden": "The Lost Canvas - Gaiden",
   "thirdClass": "Tercera Clase",
   "thronesAngel": "Ángel del Fuego",
+  "throwing": "Lanzamiento",
   "thunderclap": "Adamas Trueno",
   "tigrisFormerConstellation": "Constelación Antigua de Tigris",
   "time": "Tiempo",
   "timeOdyssey": "Odisea del Tiempo",
   "titans": "{count, plural, one {Titán} other {Titanes}}",
+  "trainingPlace": "Lugar de entrenamiento",
   "triangulumAustraleConstellation": "Constelación de Triangulum Australe",
   "triangulumConstellation": "Constelación de Triangulum",
   "triangulumMajusFormerConstellation": "Constelación Antigua de Triangulum Majus",
@@ -674,6 +1392,7 @@
   "v3": "Versión 3",
   "v4": "Versión 4",
   "v5": "Versión 5",
+  "vampire": "{count, plural, one {Vampiro} other {Vampiros}}",
   "vanaheimChamberOfHeroes": "Vanaheim (Cámara de los Héroes)",
   "velaConstellation": "Constelación de Vela",
   "vespaFormerConstellation": "Constelación Antigua de Vespa",
@@ -690,8 +1409,10 @@
   "warcry": "Adamas Grito de Guerra",
   "warriors": "Guerreros",
   "warriorsOfTheFinalHolyBattle": "Guerreros de la Última Batalla Sagrada",
+  "weaponTechnique": "Técnica con arma",
   "weapons": "Armas",
   "weiChineseConstellation": "Constelación China de Wei",
+  "weight": "Peso",
   "whip": "Látigo",
   "wisdomAngel": "Ángel del Fuego",
   "witch": "Bruja",
@@ -705,6 +1426,7 @@
   "xinChineseConstellation": "Constelación China de Xin",
   "xingChineseConstellation": "Constelación China de Xing",
   "xuChineseConstellation": "Constelación China de Xu",
+  "yearsOld": "{age} años",
   "yiChineseConstellation": "Constelación China de Yi",
   "yoroigear": "Yoroi-Gear",
   "zetaStar": "Estrella Zeta",

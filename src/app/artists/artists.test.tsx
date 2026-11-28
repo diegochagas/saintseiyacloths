@@ -91,14 +91,15 @@ describe("Artists", () => {
       );
     });
 
-    const tab = screen.getAllByRole("combobox", { name: "" })[0];
+    // The selector is the edge tabs now (one button per artist) instead of a <select>.
+    const tab = screen.getAllByRole("button", { name: "Chimaki Kuori" })[0];
 
     await act(async () => {
-      fireEvent.change(tab, { target: { value: "4" } });
+      fireEvent.click(tab);
     });
 
     expect(mockRouter.push).toHaveBeenCalledWith(`artists?q=${4}&p=${1}`);
-    expect(tab).toHaveValue("4");
+    expect(tab).toHaveAttribute("aria-current", "true");
   });
 
   it("should change router when select new page", async () => {

@@ -15,17 +15,19 @@ export default function SchemeFigure({ saint }: { saint: SaintProps }) {
   });
 
   return (
-    <figure className="flex flex-col items-center my-5 w-full">
+    <figure className="flex flex-col items-center w-full">
+      {/* 404px = the 400px web copy plus the 2px frame (e2e/scheme-image.spec.ts). */}
       <Image
-        className="border-2 border-black w-full h-auto sm:w-auto sm:h-[404px] sm:max-w-full sm:object-contain"
+        className="border-2 border-black bg-white w-full h-auto sm:w-auto sm:h-[404px] sm:max-w-full sm:object-contain"
         src={saint.image}
         width={536}
         height={400}
         alt={t("saintClothScheme")}
+        priority
       />
-
-      <figcaption>
-        <small className="font-semibold capitalize">{caption}</small>
+      <figcaption className="tz-strip tz-display mt-2 text-center">
+        {t("schemeDiagram")}
+        <small className="block font-semibold capitalize normal-case">{caption}</small>
       </figcaption>
     </figure>
   );

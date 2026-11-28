@@ -1,13 +1,16 @@
+import { ReactNode } from "react";
 import Pagination from "./pagination";
 import Saints from "@/app/components/saints";
-import Tabs, { TabProps } from "./tabs";
+import { TabProps } from "./tabs";
 import Error from "./error";
 import AdBanner from "./adbanner";
+import { EdgeTab, EdgeTabSpread } from "./taizen/class-rail";
 
 interface TableProps {
   title: string;
   tabsTitle: string;
-  tabs: TabProps[];
+  /** Tabs on the page edges; the selected one is `activeTab`. */
+  edgeTabs: EdgeTab[];
   activeTab: string;
   data: any[];
   currentPage: number;
@@ -15,10 +18,10 @@ interface TableProps {
   handleTabChange: (tab: string) => void;
   handlePageChange: (page: number) => void;
   errorMessage: string;
-  subTabs?: TabProps[];
-  subTabId?: string;
   leftDescription?: string;
   rightDescription?: string;
+  /** Block shown above the results (class introduction). */
+  intro?: ReactNode;
 }
 
 type TableResultsProps = Pick<
@@ -48,14 +51,12 @@ function TableResults(props: TableResultsProps) {
   const { data, currentPage, totalPages, handlePageChange } = props;
 
   return (
-    <div className="flex flex-col justify-center relative">
+    <div className="flex flex-col justify-center relative w-full max-w-7xl mx-auto">
       <AdBanner dataAdSlot="4211636385" className="mt-5 mb-10" />
 
-      <div className="bg-white p-5">
-        <div className="border-2 border-black p-5 max-w-7xl mb-5">
-          <TableDescriptions {...props} />
-          <Saints data={data} />
-        </div>
+      <div className="tz-page p-3 md:p-5">
+        <TableDescriptions {...props} />
+        <Saints data={data} />
 
         <Pagination
           currentPage={currentPage}
@@ -67,30 +68,29 @@ function TableResults(props: TableResultsProps) {
   );
 }
 
-export default function Table(props: TableProps) {
-  const { title, tabsTitle, tabs, activeTab, subTabs, subTabId, data, handleTabChange, errorMessage } = props;
+function TableBody(props: TableProps) {
+  const { title, data, errorMessage, intro } = props;
 
   return (
-    <div className="my-28 md:my-48 w-full flex justify-center flex-col items-center">
-      <div className="flex w-full max-w-7xl">
-        <h1 className="uppercase font-extrabold text-6xl md:text-8xl">
-          {title}
-        </h1>
+    <div className="flex flex-col gap-6">
+      {intro}
+      {data?.length > 0 ? <TableResults {...props} /> : <Error title={title}>{errorMessage}</Error>}
+    </div>
+  );
+}
+
+export default function Table(props: TableProps) {
+  const { title, tabsTitle, edgeTabs, activeTab, handleTabChange } = props;
+
+  return (
+    <div className="pt-24 md:pt-40 pb-16 w-full flex justify-center flex-col items-center">
+      <div className="flex w-full max-w-7xl px-3">
+        <h1 className="tz-display uppercase text-5xl md:text-7xl tz-rise">{title}</h1>
       </div>
 
-      {tabs?.length > 0 && (
-        <Tabs
-          tabs={tabs}
-          subTabs={subTabs}
-          activeTab={activeTab}
-          subTabId={subTabId}
-          onTabChange={handleTabChange}
-          title={tabsTitle}
-          isAlwaysActive
-        />
-      )}
-
-      {data?.length > 0 ? <TableResults {...props} /> : <Error title={title}>{errorMessage}</Error>}
+      <EdgeTabSpread entries={edgeTabs} label={tabsTitle} activeId={activeTab} onSelect={handleTabChange}>
+        <TableBody {...props} />
+      </EdgeTabSpread>
 
       <AdBanner dataAdSlot="8270037567" className="mt-10" />
     </div>

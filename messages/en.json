@@ -19,7 +19,9 @@
   },
   "actionFigure": "Action Figure",
   "adamas": "Adamas",
+  "age": "Age",
   "alfheimChamberOfLight": "Alfheim (Chamber Of Light)",
+  "allVersions": "All versions",
   "alphaStar": "Alpha Star",
   "ancestralweapon": "{count, plural, one {Ancestral Weapon} other {Ancestral Weapons}}",
   "andromedaConstellation": "Andromeda Constellation",
@@ -44,12 +46,14 @@
   "ardraHinduConstellation": "Ardra Hindu Constellation",
   "argoNavisFormerConstellation": "Argo Navis Former Constellation",
   "ariesConstellation": "Aries Constellation",
+  "armor": "Armour",
   "artist": "Artist",
   "artists": "Artists",
   "ashleshaHinduConstellation": "Ashlesha Hindu Constellation",
   "ashwiniHinduConstellation": "Ashwini Hindu Constellation",
   "asselliAndPraesepeFormerConstellation": "Asselli And Praesepe Former Constellation",
   "asterionAndCharaFormerConstellation": "Asterion And Chara Former Constellation",
+  "atDeath": "at death",
   "athenasReatLove": "Athena's Great Love",
   "audio": "Audio",
   "aurigaConstellation": "Auriga Constellation",
@@ -64,8 +68,11 @@
   "betaStar": "Beta Star",
   "bharaniHinduConstellation": "Bharani Hindu Constellation",
   "biChineseConstellation": "Bi Chinese Constellation",
+  "birthday": "Date of birth",
+  "birthplace": "Birthplace",
   "black": "Black",
   "blackcloth": "Black Cloth",
+  "bloodType": "Blood type",
   "blue-warriors": "Blue Warriors",
   "blueWarriors": "Blue Warriors",
   "bluewarrior": "Blue Warrior",
@@ -137,6 +144,40 @@
   "chronotector": "Chronotector",
   "circinusConstellation": "Circinus Constellation",
   "class": "Class",
+  "classInfo": {
+    "saints": "Warriors who have protected Athena and peace on Earth since the age of myth. There are 88, one per constellation, ranked Bronze, Silver and Gold; they fight unarmed, burning their Cosmo, and wear Cloths forged from orichalcum, gammanium and stardust.",
+    "specters": "Hades' 108 warriors, one for each Evil Star: 36 Celestial and 72 Terrestrial. They awaken whenever Athena's seal breaks, at each Holy War, and wear Surplices, armour as black as the Underworld.",
+    "mariners": "The warriors of Poseidon, Emperor of the Seas. Seven Marina Generals guard the pillars that hold the oceans above the Undersea Temple; their Scales, made of orichalcum, match the Gold Cloths.",
+    "god-warriors": "The God Warriors of Asgard, who protect Odin's representative in the frozen northern lands. They wear God Robes tied to the stars of Ursa Major and to the creatures of Norse mythology.",
+    "blue-warriors": "The warriors of Blue Graad, a land of extreme cold in northern Siberia. Hardened against ice, they once ruled those lands; in the classic manga they are led by Alexei.",
+    "angels": "Heavenly warriors in the service of the Olympian gods, such as Artemis and Apollo. They wear Glories and wield power far beyond that of humans.",
+    "fallen-angels": "Lucifer's Fallen Angels, from the fourth film. They invade the Sanctuary and defeat the surviving Gold Saints so that their lord may rule the world.",
+    "corona-saints": "The Corona Saints, guardians of Phoebus Abel, the sun god and Athena's brother, in the third film. Their armour shines like the solar corona.",
+    "dryads": "Followers and warriors of Eris, goddess of discord. In Saintia Shō they are the Dryads, spirits born from seeds of evil; in the first film, the Ghost Saints revived by the goddess.",
+    "gigas": "The Giants, children of Gaia and allies of the Titans, led by Typhon. They wear Adamas and fight the Saints in the Gigantomachia novel and in Episode G.",
+    "titans": "The twelve Titan gods led by Cronus, sealed away in the age of myth. In Episode G they awaken, wearing Somas, and challenge the Gold Saints.",
+    "primordial-gods": "The oldest deities of the cosmos, such as Gaia, Uranus and Pontus. They appear in Episode G and Episode G Requiem as the force behind the Titans.",
+    "olympians": "The twelve gods of Olympus, ruled by Zeus. They wear Kamui, garments only gods may use; the Taizen encyclopedia revealed their schemes.",
+    "hours": "Warriors bound to Chronos, the god of time. In Time Odyssey the Hours and their allies bend time against Athena's Saints.",
+    "pallasites": "The warriors of Pallas, goddess of love and Athena's sister, in Saint Seiya Omega. They wear Chronotectors and can stop people's time.",
+    "martians": "The army of Mars, god of war, the first great enemy of Saint Seiya Omega. They wear Galaxies and are commanded by the Four Heavenly Kings.",
+    "berserkers": "The warriors of Ares, god of war, driven by battle fury. They appear in The Lost Canvas Gaiden.",
+    "satellites": "The warrior women of Artemis, goddess of the Moon, commanded by Callisto. They guard the road to Olympus in Next Dimension.",
+    "gladiators": "Warriors of Episode G Assassin who wield sacred swords, gathered around Arthur Pendragon and drawn from several timelines.",
+    "faceless": "The Faceless of Episode G Assassin: warriors serving Hades who take the place of the 108 Specters in that timeline.",
+    "golden-tribe": "The warriors of Astraea, goddess of justice, come from the Golden Age. They are the adversaries of the Golden Age novel.",
+    "golden-warriors": "The golden warriors of Guardians of the Cosmos, the American adaptation planned by Renaissance Atlantic in the 1990s.",
+    "guardians": "The Guardians of StarStorm, the 1994 American live-action pilot based on Saint Seiya.",
+    "anunnakis": "Deities of ancient Mesopotamia, such as Apsu and Enki, who wield ancestral weapons.",
+    "fairies": "Warriors of Celtic myth bound to Balor, who face the Gold Saints in The Lost Canvas Gaiden.",
+    "jaguars": "Aztec warriors of Tezcatlipoca, who wear Nahuals in The Lost Canvas Gaiden.",
+    "jewels": "The warriors of Garnet, who draw their power from gemstones, in The Lost Canvas Gaiden.",
+    "taonias": "Warriors from China in The Lost Canvas Gaiden, who fight with the power of tattoos.",
+    "legionaries": "Warriors of the gods of Egypt, led by Ra, who cross the Gold Saints' path in Episode G.",
+    "spirits": "The warriors of Nemesis, goddess of vengeance, in Rerise of Poseidon. They wear Shells and attack the Earth after the war against Hades.",
+    "nothing-servants": "Servants of Lamech, the god of Nothingness, created for the game Saint Seiya Online. Their goal is to erase all existence.",
+    "others": "Schemes that belong to no army: characters never released, Kurumada's prototypes and warriors from other series that inspired or were inspired by Saint Seiya."
+  },
   "classes": "Classes",
   "classic": "Classic",
   "claw": "Claw",
@@ -159,6 +200,8 @@
   "coronaaustralis": "Corona Australis",
   "coronaborealis": "Corona Borealis",
   "coronacloth": "Corona Cloth",
+  "correlationDiagram": "Correlation diagram of the Saint Seiya works",
+  "correlationDiagramDescription": "How every manga, anime, film, book and game catalogued on the site relates to Masami Kurumada's original manga. Pick a work to see its cloth schemes.",
   "corvusConstellation": "Corvus Constellation",
   "cosmoSpecial": "Cosmo Special",
   "countryNotFound": "Error: Country not found!",
@@ -183,6 +226,7 @@
   "dark": "Dark",
   "darkLightning": "Dark Lightning",
   "deadlyScythe": "Deadly Scythe",
+  "deity": "Deity",
   "delphinusConstellation": "Delphinus Constellation",
   "deltaStar": "Delta Star",
   "deltotonFormerConstellation": "Deltoton Former Constellation",
@@ -190,6 +234,7 @@
   "demontwindog": "Demon Twin Dog",
   "dentaliumFormerConstellation": "Dentalium Former Constellation",
   "diChineseConstellation": "Di Chinese Constellation",
+  "diagram": "Diagram",
   "dimension": "Dimension",
   "divine": "Divine",
   "divineJustice": "Divine Justice",
@@ -204,6 +249,7 @@
   "ebony": "Ebony",
   "elektron": "Elektron",
   "encyclopedia": "Encyclopedia",
+  "encyclopediaTagline": "The encyclopedia of cloth schemes",
   "ephodosBattalion": "Ephodos Battalion",
   "episodeG": "Episode G",
   "episodeG0Aiolos": "Episode G: 0 - Aiolos",
@@ -211,6 +257,18 @@
   "episodeGRequiem": "Episode G - Requiem",
   "epsilonStar": "Epsilon Star",
   "equuleusConstellation": "Equuleus Constellation",
+  "eraAfterHolyWar": "After the Holy War",
+  "eraAfterHolyWarDescription": "Stories that follow the battle against Hades.",
+  "eraCurrent": "Present age",
+  "eraCurrentDescription": "The age of Pegasus Seiya.",
+  "eraMyth": "Age of myth",
+  "eraMythDescription": "The origin of the gods, the Saints and the Cloths.",
+  "eraNewGeneration": "The new generation",
+  "eraNewGenerationDescription": "The age of Pegasus Koga, decades after the present age.",
+  "eraOtherUniverses": "Other universes",
+  "eraOtherUniversesDescription": "Retellings, games and products outside the main timeline.",
+  "eraPreviousHolyWar": "Age of the previous Holy War",
+  "eraPreviousHolyWarDescription": "The age of Pegasus Tenma, more than 240 years ago.",
   "eridanusConstellation": "Eridanus Constellation",
   "errorFetchingData": "Error fetching data:",
   "errorForbidden": "Forbidden",
@@ -233,9 +291,12 @@
   "fanart": "Fanart",
   "fangChineseConstellation": "Fang Chinese Constellation",
   "felisFormerConstellation": "Felis Former Constellation",
+  "ficha": "Profile",
+  "fightingSkills": "Fighting skills",
   "finalEdition": "Final Edition",
   "fireAngel": "Fire Angel",
   "firstClass": "First Class",
+  "footerStatuesAlt": "Statues of Athena and her Saints, from the Saint Seiya manga",
   "fornaxConstellation": "Fornax Constellation",
   "fourHeavenlyKingsOfMars": "Four Heavenly Kings Of Mars",
   "fredericiHonoresFormerConstellation": "Frederici Honores Former Constellation",
@@ -274,6 +335,7 @@
   "goldenTribe": "Golden Tribe",
   "goldenWarriors": "Golden Warriors",
   "grigoris": "Grigoris",
+  "groupsCount": "Groups",
   "grusConstellation": "Grus Constellation",
   "gryphitesFormerConstellation": "Gryphites Former Constellation",
   "guardians": "Guardians",
@@ -285,6 +347,7 @@
   "heavenChapterOverture": "Heaven Chapter: Overture",
   "heavenlyKing": "Heavenly King",
   "hecatonchires": "Hecatonchires",
+  "height": "Height",
   "helheimChamberOfDead": "Helheim (Chamber Of Dead)",
   "heraclesConstellation": "Heracles Constellation",
   "highMartian": "High Martian",
@@ -329,6 +392,7 @@
   "jyeshthaHinduConstellation": "Jyeshtha Hindu Constellation",
   "kamui": "Kamui",
   "kangChineseConstellation": "Kang Chinese Constellation",
+  "kick": "Kick",
   "king": "King",
   "knightsOfTheZodiac": "Knights of the Zodiac",
   "krittikaHinduConstellation": "Krittika Hindu Constellation",
@@ -419,10 +483,13 @@
   "omega": "Omega",
   "ophiuchusConstellation": "Ophiuchus Constellation",
   "orb": "Orb",
+  "originalManga": "Original manga",
+  "originalWorkBy": "Original work: Masami Kurumada · 28 volumes",
   "orionConstellation": "Orion Constellation",
   "otherCharacters": "Other Characters",
   "otherTitans": "Other Titans",
   "otherVersions": "Other Versions",
+  "otherWorks": "Others",
   "others": "Others",
   "outsideStory": "Outside story",
   "pageTop": "Page top",
@@ -453,8 +520,623 @@
   "primordial-gods": "Primordial Gods",
   "primordialGods": "Primordial Gods",
   "principal": "Principal",
+  "profiles": {
+    "379": {
+      "birthplace": "Japan",
+      "training": "Greece – Sanctuary",
+      "techniques": "Pegasus Ryusei-ken, Pegasus Suisei-ken, Pegasus Rolling Crusher",
+      "quote": "His burning Cosmo lights the flame of the Pegasus Saint's miracles!",
+      "fighting": "Skilled at hitting the opponent with successive punches thanks to his great agility. He sometimes uses throws, but his real strength is his grit: he meets every enemy head-on.",
+      "bio": "Taken in by the Graad Foundation as a child, he was sent to Greece and came back as the Pegasus Saint. He joined the Galaxian Wars to find his sister Seika and awakened to his mission of protecting Athena. His unbreakable spirit has worked more than one miracle."
+    },
+    "390": {
+      "birthplace": "Japan",
+      "training": "China – Five Old Peaks of Rozan",
+      "techniques": "Rozan Shoryu-ha, Rozan Kouryu-ha, Rozan Ryu-hisho, Rozan Hyakuryu-ha",
+      "quote": "For justice and friendship... an invincible Saint who overcomes every obstacle.",
+      "fighting": "He always ends up in fights beyond his limits, and is often badly wounded, blinded or bleeding. That is when his Cosmo grows the most and brings down powerful enemies.",
+      "bio": "Bronze Saint trained at the Five Old Peaks of Rozan, in China. Serious and loyal, he does not fear giving his life for a just cause. He lost his sight twice, against Algol and against Krishna, and miraculously recovered it."
+    },
+    "185": {
+      "birthplace": "Russia",
+      "training": "Eastern Siberia",
+      "techniques": "Diamond Dust, Aurora Execution, Kalitso, Kholodnyi Smerch",
+      "quote": "Dance, Cygnus! Carry the cold of absolute zero on your wings.",
+      "fighting": "He manipulates cold. With Aquarius Camus as his master, his ability was developed far beyond that of the Bronze Saints.",
+      "bio": "He became a Saint in the glaciers of eastern Siberia under Camus. He tries to stay rational but cannot abandon his emotional side: his mother Natassia rests in a ship sunk beneath the ice."
+    },
+    "395": {
+      "birthplace": "Japan",
+      "training": "Andromeda Island",
+      "techniques": "Nebula Storm, Nebula Stream, Thunder Wave, Nebula Chain, Rolling Defense, Spider Net, Casting Net, Spiral Duct, Boomerang Shoot, Wild Trap, Great Capture",
+      "quote": "A peaceful Saint of Athena hiding a powerful Cosmo.",
+      "fighting": "He handles the Andromeda Chain in every situation. He has one of the greatest Cosmos among Athena's Saints, enough to fight even without the chain.",
+      "bio": "Always protected by his brother Ikki, he survived the training on Andromeda Island against all expectations. Peaceful, he hates fighting, yet never hesitates to offer his own life to spare others."
+    },
+    "193": {
+      "birthplace": "Japan",
+      "training": "South Pacific – Death Queen Island",
+      "techniques": "Houou Guenma-ken, Houyoku Tensho",
+      "quote": "The lone immortal bird who left his tears and his kindness in hell!",
+      "fighting": "His strength is far beyond a Bronze Saint's and he has won countless battles with the beat of his wings. He also uses psychic techniques against his enemies.",
+      "bio": "Shun's brother. On Death Queen Island he saw Esmeralda, the girl he loved, die and learned the secret of his birth, and he came to hate everything. After fighting Seiya he reappears whenever his brothers are in danger."
+    },
+    "166": {
+      "quote": "Love and mercy are useless! Hatred is the only source of strength!",
+      "bio": "Mysterious Saint who trained Ikki on Death Queen Island. He believed hatred is the true source of strength and planted it in his disciple's heart, who ends up killing him."
+    },
+    "207": {
+      "birthplace": "Samoa",
+      "training": "Death Queen Island",
+      "techniques": "Death Queen Inferno",
+      "quote": "The lord of all evil who rules Death Queen Island.",
+      "bio": "He led the Black Saints on Death Queen Island. He fought Ikki when he came for the Phoenix Cloth and was defeated by the Phoenix Illusion Fist."
+    },
+    "387": {
+      "birthplace": "Poland",
+      "training": "Death Queen Island",
+      "bio": "He fights alongside his blind brother. He is moved by Shiryu, who risks his own life for his friends."
+    },
+    "519": {
+      "birthplace": "Turkey",
+      "training": "Death Queen Island",
+      "techniques": "Black Fang Nebula",
+      "bio": "A cold man who strikes Shun without scruple even when he cannot fight back. He wields the Black Chain, which drains the opponent's life."
+    },
+    "227": {
+      "birthplace": "Israel",
+      "training": "Death Queen Island",
+      "techniques": "Black Pegasus Ryusei-ken, Kokushi-ken",
+      "bio": "His Black Meteor, also called Black Death, poisons the victim's blood and kills slowly."
+    },
+    "210": {
+      "birthplace": "Finland",
+      "training": "Death Queen Island",
+      "techniques": "Black Blizzard",
+      "bio": "He manipulates black ice. Before dying he used his last strength to send Ikki what he had learned about Hyoga's technique."
+    },
+    "202": {
+      "birthplace": "Japan",
+      "training": "Algeria – Oran",
+      "techniques": "Unicorn Gallop",
+      "quote": "The Unicorn's neigh echoes across the starry sky!",
+      "bio": "He beat Ban in the Galaxian Wars and lost to Shun. In love with Saori since childhood, he went back to Algeria to train and returns to the Sanctuary to protect Athena."
+    },
+    "55": {
+      "birthplace": "Japan",
+      "training": "Tanzania – Kilimanjaro",
+      "techniques": "Lionet Bomber",
+      "quote": "A fiery Saint with the enthusiasm of a lion!!!",
+      "bio": "One of the orphans recruited by the Graad Foundation. He returned to Japan as the Lionet Saint, lost to Jabu in the Galaxian Wars and resumed training on Kilimanjaro."
+    },
+    "192": {
+      "birthplace": "Japan",
+      "training": "Finland – Lake Holtz",
+      "techniques": "Mellow Poison",
+      "quote": "Poison claws that grow back again and again!",
+      "bio": "Snake-like, sinuous movements are his trademark. Beaten by Hyoga in the Galaxian Wars, he returned to Finland to train and later led the Sanctuary's soldiers against Hades' army."
+    },
+    "152": {
+      "birthplace": "Japan",
+      "training": "Canada – Rocky Mountains",
+      "techniques": "Hanging Bear",
+      "quote": "Brute strength able to crush even giant wild bears!",
+      "bio": "Seiya's opponent in the first match of the Galaxian Wars. Physically the strongest of the Bronze Saints, he crushes opponents with 1,900 kg of pressure."
+    },
+    "301": {
+      "birthplace": "Japan",
+      "training": "Liberia – Bomi Hills",
+      "techniques": "Dead Howling",
+      "quote": "The wolf's howl tears through the skies!",
+      "bio": "He attacks with quick strikes and retreats, relying on agility. He challenged Ikki in the Galaxian Wars arena and fell to a single blow; later he went to the Sanctuary with Jabu."
+    },
+    "215": {
+      "birthplace": "Ethiopia",
+      "training": "Andromeda Island",
+      "quote": "Passion hidden beneath the mask. Her whip strikes out of love...!",
+      "bio": "Female Saint trained by Daidalos on Andromeda Island beside Shun, whom she always looked after. To keep him from the battle at the Sanctuary she challenges him and even removes her mask."
+    },
+    "230": {
+      "birthplace": "Tibet",
+      "training": "Jamir",
+      "quote": "His mental powers and his cheeky mouth are bigger than a Saint's!?",
+      "bio": "A boy who serves Mu in Jamir. He has telekinesis and teleportation, and is believed to descend from the same people as Mu and Shion, who know how to repair Cloths."
+    },
+    "76": {
+      "birthplace": "Greece",
+      "training": "Greece – Sanctuary",
+      "quote": "The warrior who left for heaven in the name of his love...",
+      "bio": "He fought Seiya for the right to wear the Pegasus Cloth. Rough, but secretly in love with his master Shaina, he gave his life to protect Seiya and free Aiolia from the Demon Emperor Fist."
+    },
+    "571": {
+      "birthplace": "Siberia",
+      "bio": "Hyoga's young admirer, from the village of Kohoutek in eastern Siberia. He carried the Cygnus Cloth to Hyoga when he was held hostage in Blue Graad."
+    },
+    "139": {
+      "birthplace": "Blue Graad",
+      "techniques": "Blue Impulse",
+      "quote": "A legendary warrior from the northern lands!",
+      "bio": "Banished from Blue Graad, he gathered men to form the Blue Warriors. Immune to cold, he captured Hyoga with the Blue Impulse and killed his own father before seeing his mistake."
+    },
+    "140": {
+      "birthplace": "Blue Graad",
+      "bio": "Daughter of Piotr, ruler of Blue Graad. She loves her father and her brother Alexei and grieves at his violence. She cared for Hyoga while he was a prisoner; she shares his mother's name."
+    },
+    "266": {
+      "birthplace": "Japan",
+      "training": "Greece – Sanctuary",
+      "techniques": "Eagle Toe Flash, Ryusei-ken, Ku-en",
+      "quote": "A mysterious female Saint, always secretly watching over Seiya.",
+      "fighting": "Agile strikes are her strength. She makes up for a lack of raw power with strategy and precision, spotting the enemy's weak points in an instant and hitting them with kicks.",
+      "bio": "Silver Saint who trained Seiya until he earned his Cloth. Observant and rational, she helps the Bronze Saints whenever they need it and climbs Star Hill to uncover the truth about the Pope."
+    },
+    "386": {
+      "birthplace": "Italy",
+      "training": "Greece – Sanctuary",
+      "techniques": "Thunder Claw",
+      "quote": "Unrequited love is the cross this female Saint bears.",
+      "fighting": "Her main weapon is her sharp claws, driven precisely into the opponent at the speed of sound. She makes the most of her agility and lightness.",
+      "bio": "Female Saint who trained Cassios. She sought revenge for her disciple's defeat, but Seiya saw her face beneath the mask and she came to love him in secret, even taking Aiolia's blow for him."
+    },
+    "287": {
+      "birthplace": "France",
+      "training": "France – Côte d'Azur",
+      "techniques": "Marble Tripper",
+      "quote": "The beautiful silver killer.",
+      "bio": "Silver Saint who commands whirlwinds able to shake Mount Fuji. He prided himself on never having been scratched, until he met Seiya's resistance."
+    },
+    "295": {
+      "birthplace": "New Zealand",
+      "training": "New Zealand",
+      "techniques": "Kaitos Spouting Bomber",
+      "quote": "The power of his punch equals storms on the high seas!",
+      "bio": "Silver Saint who blocks Seiya's way together with Asterion. He tortures Marin to lure him, unleashes Seiya's fury and falls to the Pegasus Meteor and Rolling Crush."
+    },
+    "42": {
+      "birthplace": "Denmark",
+      "training": "Austria – Brocken Mountains",
+      "techniques": "Million Ghost Attack",
+      "quote": "The hunting dog's spiritual gaze sees into your soul!",
+      "bio": "Silver Saint sent to kill Seiya. He reads minds through the Satori technique and foresaw all of Seiya's attacks, but was helpless once Marin emptied her mind."
+    },
+    "50": {
+      "birthplace": "Iraq",
+      "training": "Kentauros Island",
+      "techniques": "Fotia Roufihtra",
+      "quote": "A rising killer instinct strikes in the shape of demonic fire!",
+      "bio": "Silver Saint who came to Japan with Misty to kill Seiya. He creates fire with his Cosmo from the friction of the air and was beaten by Hyoga's ice."
+    },
+    "205": {
+      "birthplace": "England",
+      "training": "England – Scotland",
+      "techniques": "Black Wing Shaft",
+      "quote": "Black wings that cover the sky! A killer who appears among the birds.",
+      "bio": "His mission was to kidnap Saori and recover the Gold Cloth. He controls crows and even pins Seiya down with the Black Wing Shaft, but is defeated by Ikki."
+    },
+    "18": {
+      "birthplace": "Saudi Arabia",
+      "training": "Australia",
+      "techniques": "Rhas Al-Ghûl Gorgoneion",
+      "quote": "A terrible power of petrification. The Saint who holds the demon's head.",
+      "bio": "Sent to destroy the Graad Coliseum and capture Saori. His Medusa Shield turns to stone whoever looks at it; he petrified Seiya and Shun but lost to Shiryu, who blinded himself to face him."
+    },
+    "72": {
+      "birthplace": "Greece",
+      "training": "Greece – Sanctuary",
+      "techniques": "Saucer Attack",
+      "quote": "No one escapes the endless pursuit of his discs!",
+      "bio": "He came to Japan with Algol on the Pope's orders. His weapon is discs charged with Cosmo; he tried to kidnap Saori and had his mind shattered by the Phoenix Illusion Fist."
+    },
+    "96": {
+      "birthplace": "Italy",
+      "training": "Italy – Sicily",
+      "quote": "The mace of hell that shatters even iron!",
+      "bio": "He faced Ikki alongside Capella and Algol to capture Saori. His weapon is an iron ball and chain; he was defeated by Shun's Andromeda Chain."
+    },
+    "17": {
+      "birthplace": "Africa",
+      "training": "Uganda",
+      "techniques": "Kornephoros",
+      "quote": "A flash of the arm!!! The terrible giant of colossal strength.",
+      "bio": "Sent to watch Aiolia, who had come to eliminate Seiya. He has the greatest physical strength among Athena's Saints, but was wiped out by Seiya wearing the Gold Cloth."
+    },
+    "103": {
+      "birthplace": "Mexico",
+      "training": "Mexico – Highlands",
+      "techniques": "Dead End Fly",
+      "quote": "The buzz of the fly brings death!",
+      "bio": "He watched Aiolia together with Algethi. He favours aerial attacks; he tried to avenge his comrades but was no match for Seiya in the Gold Cloth."
+    },
+    "401": {
+      "birthplace": "East Germany",
+      "training": "Sanctuary – Greece",
+      "quote": "The great dog's fangs never let the enemy escape!",
+      "bio": "One of those sent by the Sanctuary to kill Seiya, whom he saw as a traitor. Like Dio, he was felled by a blow from Seiya in the Gold Cloth."
+    },
+    "344": {
+      "birthplace": "Libya",
+      "training": "Egypt – Thebes",
+      "techniques": "Phantom Arrow",
+      "quote": "An unerring arrow striking the goddess Athena!",
+      "bio": "He attacks Saori as soon as she reaches the Sanctuary. Among thousands of phantom arrows he hits Athena with a golden one that only the Pope can remove and that kills in twelve hours."
+    },
+    "476": {
+      "birthplace": "Argentina",
+      "training": "Ethiopia – Andromeda Island",
+      "quote": "A devoted master, always attentive and concerned for Shun.",
+      "fighting": "There is no blow he cannot deliver. A skilled warrior, he uses every kind of attack and knows the abilities of the other Cloths well.",
+      "bio": "Silver Saint who trained Shun and June on Andromeda Island. Honest and respected, he distrusted the Pope and ignored his summons, so Aphrodite was sent to kill him."
+    },
+    "318": {
+      "birthplace": "Greece",
+      "training": "Greece – Sanctuary",
+      "techniques": "Stringer Nocturne, Stringer Fine, Death Trip Serenade",
+      "quote": "The sound of his lyre is the sad chords of love.",
+      "fighting": "He avoids hand-to-hand fighting and attacks with his lyre. The sound of its strings paralyses the enemy and wounds the mind; his sleep-inducing technique reaches even the gods.",
+      "bio": "Legendary Silver Saint said to surpass the Gold Saints. He went down to the Underworld for his beloved Eurydice and stayed there by choice, until Seiya convinces him to fight for Athena again."
+    },
+    "296": {
+      "birthplace": "Tibet",
+      "training": "Jamir",
+      "techniques": "Crystal Wall, Stardust Revolution, Starlight Extinction, Psychokinesis",
+      "quote": "The mystery in his eyes is the gaze of justice fixed on the truth.",
+      "fighting": "Known as one of the strongest Saints, his true power has always been veiled in mystery. His techniques blend strength and psychic power, inherited from his master Shion.",
+      "bio": "Gold Saint who guards the House of Aries and the only one able to restore Cloths. Distrusting the Pope, he withdrew from the Sanctuary to Jamir, yet never stopped doing his duty."
+    },
+    "15": {
+      "birthplace": "Brazil",
+      "training": "Brazil",
+      "techniques": "Great Horn",
+      "quote": "The brave golden bull raising a wall of iron!",
+      "fighting": "His huge physical strength stands out, yet he is agile for his size. He uses a technique similar to iai, the quick sword draw.",
+      "bio": "Gold Saint of the House of Taurus, with uncommon endurance and a frank nature. He let Seiya pass after his horn was broken, and died heroically fighting Deep Niobe."
+    },
+    "97": {
+      "birthplace": "Italy",
+      "training": "Sicily",
+      "techniques": "Sekishiki Meikai-ha",
+      "quote": "Fighting is his life! Killing is his joy!",
+      "fighting": "He strikes directly at the opponent's mind, sending it to the gates of the Underworld. He can come and go between both worlds while staying human.",
+      "bio": "Gold Saint of the House of Cancer, whose walls show the faces of his victims. To him might is justice; forsaken by his own Cloth he dies before Shiryu and returns as a Specter."
+    },
+    "370": {
+      "birthplace": "Greece",
+      "training": "Greece – Sanctuary",
+      "techniques": "Galaxian Explosion, Another Dimension, Guenrou Maou-ken",
+      "quote": "The Sanctuary's traitor, torn between good and evil!",
+      "fighting": "One of the most skilled of the Gold Saints. Besides great physical attack power, he uses psychic blows that manipulate the enemy's mind.",
+      "bio": "Seen as the Pope's natural successor, he hid a split personality. He murdered Shion, usurped his seat for thirteen years and tried to kill Athena; once purified, he took his own life."
+    },
+    "10": {
+      "birthplace": "Greece",
+      "training": "Greece – Sanctuary",
+      "techniques": "Lightning Plasma, Lightning Bolt",
+      "quote": "A hero brave as a lion! Always fighting for Athena!",
+      "fighting": "He uses the most traditional techniques of Athena's Saints: essentially punches, but a punch at the speed of light is lethal.",
+      "bio": "Aiolos' brother. To clear the family name he swore loyalty to the Pope, but his pure heart made him one of the first Gold Saints to recognise Athena. Against Hades he was the Sanctuary's spearhead."
+    },
+    "381": {
+      "birthplace": "India",
+      "training": "India – Ganges",
+      "techniques": "Tembu Horin, Rikudo Rinne, Tenma Koufuku, Kahn, Tenkuuhaja Chimimoryo",
+      "quote": "The man closest to God! The world of emptiness is an invitation to death!",
+      "fighting": "He has the greatest Cosmo among Athena's Saints, enough to be called the man closest to God. All of his techniques carry extraordinary destructive power.",
+      "bio": "Gold Saint of the House of Virgo, regarded as the reincarnation of Buddha. He sees the truth behind appearances. He accepted the Athena Exclamation of Saga, Shura and Camus in order to follow Athena into the Underworld."
+    },
+    "106": {
+      "birthplace": "China",
+      "training": "China – Five Old Peaks of Rozan",
+      "techniques": "Rozan Shoryu-ha, Rozan Hyakuryu-ha",
+      "quote": "The legendary Saint upon the Five Old Peaks of Rozan!!!",
+      "fighting": "A survivor of the last Holy War, he stayed alive through Misopetha-Menos, the slowed-ageing technique granted by Athena. Against Hades he regained his original form and showed his full ability.",
+      "bio": "He fought 243 years ago beside Shion. Ever since, at the Five Old Peaks of Rozan, he has watched the tower where Hades' Specters are sealed, and he was Shiryu's master."
+    },
+    "279": {
+      "birthplace": "Greece",
+      "training": "Greece – Milos Island",
+      "techniques": "Restriction, Scarlet Needle",
+      "quote": "His fingers let no evil escape!",
+      "fighting": "The precision of his strikes is striking: his finger pierces exactly the spot he chooses. The Scarlet Needle, driven into a nerve centre, hurts like a scorpion's sting.",
+      "bio": "Gold Saint of the House of Scorpio, proud and merciless toward enemies. He fought Hyoga and ended up saving his life; later he accepted Kanon as a comrade after testing him with the Scarlet Needle."
+    },
+    "11": {
+      "birthplace": "Greece",
+      "training": "Greece – Sanctuary",
+      "quote": "His loyalty protects Athena to this day!!!",
+      "fighting": "Admired by all as much as Saga, he was the other candidate for Pope. Besides his fighting skill he had an excellent character; his secret techniques are now legend.",
+      "bio": "Thirteen years ago he saved the infant Athena from the Pope and entrusted her, with the Sagittarius Cloth, to Mitsumasa Kido before dying. Branded a traitor, his soul still guides the Cloth and helps Seiya at critical moments."
+    },
+    "396": {
+      "birthplace": "Spain",
+      "training": "Spain – Pyrenees",
+      "techniques": "Excalibur, Jumping Stones",
+      "quote": "There is nothing the holy sword in his arm cannot cut through!",
+      "fighting": "He carries the power of the holy sword in his arm, able to cut even Cloths, and is also skilled with his legs. A Saint with a superb fighting style.",
+      "bio": "Gold Saint of the House of Capricorn. He believed strength could turn evil into justice; facing Shiryu he sees his error and finally saves his life, giving him his own Cloth and Excalibur."
+    },
+    "71": {
+      "birthplace": "France",
+      "training": "Siberia",
+      "techniques": "Aurora Execution, Freezing Coffin",
+      "quote": "A warm soul hidden behind eternal cold!!!",
+      "fighting": "He perfected every ice-fighting technique. He keeps an overview of any situation and always picks the most fitting strategy.",
+      "bio": "Gold Saint of the House of Aquarius and Hyoga's master in Siberia. Forced to fight his disciple, he taught him absolute zero in battle and gave his life so that Hyoga could master the Aurora Execution."
+    },
+    "27": {
+      "birthplace": "Sweden",
+      "training": "Greenland",
+      "techniques": "Bloody Rose, Piranhan Rose, Royal Demon Rose",
+      "quote": "The beautiful roses are an invitation to death. The last fortress guarding the Pope!!!",
+      "fighting": "The red rose steals the senses, the black one shreds everything before it and the white one drains the victim's blood. His Cosmo turns the nature of roses into weapons.",
+      "bio": "Guardian of the last house of the zodiac. He believed only supreme power could bring peace and order, even if that power was evil, so he obeyed the Pope and killed Daidalos, Shun's master."
+    },
+    "389": {
+      "birthplace": "Tibet",
+      "techniques": "Crystal Wall, Stardust Revolution",
+      "quote": "He faces one more Holy War, no matter if his name is dishonoured!!!",
+      "fighting": "Being one of the few survivors of the last and bloodiest Holy War shows how skilled he is. Without the handicap of age, Saga would probably not have killed him.",
+      "bio": "With Dohko he survived the Holy War of 243 years ago and became Pope. Murdered by Saga, he returned rejuvenated as a Specter in order to secretly lead Athena to Hades. He was Mu's master."
+    },
+    "374": {
+      "birthplace": "Greece – Sanctuary",
+      "training": "None",
+      "quote": "The noble goddess! Her love wipes out evil and saves the world!",
+      "bio": "The goddess who is reborn every few centuries to keep evil from ruling the world. Entrusted by Aiolos to Mitsumasa Kido, she inherited the Graad Foundation. Her Cosmo heals dying Saints and her blood awakens the power of the Cloths."
+    },
+    "52": {
+      "birthplace": "Canada",
+      "techniques": "Rising Billows, God Breath",
+      "quote": "Master of the divine breath that repels any enemy blow!",
+      "fighting": "He controls air currents, lifting the opponent with a breath or raising walls of air for protection. The other Marina Generals admired these techniques as divine.",
+      "bio": "Marina General of the North Pacific Pillar. He is on a Gold Saint's level but had never faced anyone stronger than himself; Seiya, always pitted against superior foes, won for that reason."
+    },
+    "404": {
+      "birthplace": "Austria",
+      "techniques": "Dead End Symphony, Dead End Climax",
+      "quote": "The sound of his flute is the beautiful, sad chords of death.",
+      "fighting": "He uses neither physical technique nor weapon: the sound of his flute and his musical talent are enough. The melody enters the opponent's mind and destroys the brain.",
+      "bio": "Marina General of the South Atlantic Pillar, able to corner even Aldebaran. Pure of heart, he believed in Poseidon's utopia; realising the deceit, he went on to help the flood victims alongside Julian."
+    },
+    "236": {
+      "birthplace": "Ceylon",
+      "techniques": "Flashing Lancer, Maha Roshini",
+      "quote": "There is nothing his golden lance cannot pierce!",
+      "fighting": "His favourite move is striking enemies with his lance. Even without it his power does not drop: he opens his chakras and raises invisible protective walls.",
+      "bio": "Marina General of the Indian Ocean Pillar. A mystic, he releases Kundalini energy through his chakras. He cornered Shiryu but lost when Excalibur severed his chakras."
+    },
+    "195": {
+      "birthplace": "San Félix Island",
+      "techniques": "Big Tornado, Queen Bee's Stinger, Eagle Clutch, Serpent Strangler, Wolf's Fang, Vampire Inhale, Grizzly Slap",
+      "quote": "The incarnation of the sea monster that harbours the six demon beasts!",
+      "fighting": "He uses techniques inspired by the five beasts and the insect his Scale harbours, choosing each according to the enemy.",
+      "bio": "Marina General of the South Pacific Pillar. Scylla's range of attacks alarmed Shun, but the Andromeda Chain and the Nebula Storm overcame him; he threw himself before his pillar to shield it with his life."
+    },
+    "224": {
+      "birthplace": "Portugal",
+      "techniques": "Salamander Shock",
+      "quote": "An unforgivable water demon who toys with the love in people's hearts.",
+      "fighting": "One of the most threatening Generals, not for fighting skill but because he stops at nothing: he deceives the opponent and takes him down in one blow.",
+      "bio": "Marina General of the Antarctic Ocean Pillar. He reads minds and takes the shape of the person someone loves most. He brought down Seiya, Hyoga and Shun but could not fool Ikki."
+    },
+    "197": {
+      "birthplace": "Finland",
+      "training": "Siberia",
+      "techniques": "Aurora Borealis",
+      "quote": "A general of ice, rational and great-hearted.",
+      "fighting": "A disciple of Camus alongside Hyoga, he handles cold just as well. In training he was considered worthy of becoming a Saint of Athena.",
+      "bio": "Marina General of the Arctic Ocean Pillar. He vanished in a current while saving Hyoga's life and was rescued by Poseidon. He believed everything had to be destroyed to save the Earth."
+    },
+    "221": {
+      "birthplace": "Greece",
+      "techniques": "Galaxian Explosion, Another Dimension, Golden Triangle",
+      "quote": "The usurper of the sea floor, deceiving even the gods!",
+      "fighting": "Like his twin Saga, he uses techniques that manipulate the mind and space. He can hurl an opponent into another dimension or bend the dimensions.",
+      "bio": "Saga's twin, imprisoned by him at Cape Sounion. He freed Poseidon's soul and posed as the Sea Dragon General to rule land and sea. Redeemed, he succeeded his brother as the Gemini Saint."
+    },
+    "214": {
+      "birthplace": "Greece",
+      "quote": "The Emperor of the Seas swallowing the face of the Earth!",
+      "bio": "The incarnation of Poseidon, who is always reborn in the Solo family, a power in sea trade. Awakened by accident by Kanon, he planned a utopia after wiping out mankind with a flood."
+    },
+    "432": {
+      "birthplace": "Denmark",
+      "quote": "The mermaid's invitation to the undersea battle... a gentle servant of the Emperor of the Seas.",
+      "fighting": "She confuses opponents with quick movements learned as a secret agent. Her main role is that of messenger, so she has few fighting skills.",
+      "bio": "She appeared before Julian Solo on his 16th birthday to awaken him as Emperor of the Seas. Loyal to the end, she gave her life to carry him safely ashore when the Undersea Temple collapsed."
+    },
+    "268": {
+      "birthplace": "Malaysia",
+      "training": "None",
+      "techniques": "Big Fart, Little Vert",
+      "quote": "Silence is the rule. One peep and say goodbye.",
+      "bio": "A rank-and-file soldier of the Underworld and guide of the Court of Judgement in the 1st Prison. He led Seiya and Shun to Lune, who executed him for making noise."
+    },
+    "304": {
+      "birthplace": "Bolivia",
+      "training": "None",
+      "techniques": "Deep Fragrance, Dead Perfume",
+      "quote": "The demonic fragrance that fills the air.",
+      "bio": "Specter who invaded the Sanctuary on Rhadamanthys' orders. The scent of his Surplice numbs the nervous system; he defeated Aldebaran but was fatally wounded himself."
+    },
+    "472": {
+      "birthplace": "Cambodia",
+      "training": "None",
+      "techniques": "Jumping Smash",
+      "quote": "A poisonous toad in black armour, howling in the dark.",
+      "bio": "A treacherous, fawning Specter under Rhadamanthys. For having abused Camus he was crushed by Hyoga's Aurora Execution."
+    },
+    "300": {
+      "birthplace": "Australia",
+      "training": "None",
+      "techniques": "Ugly Eruption, Silky Thread",
+      "quote": "A demon in metamorphosis. The beautiful butterfly inviting you to the Underworld.",
+      "bio": "A mysterious Specter who grows stronger with each metamorphosis. An honourable fighter, he challenged Mu to a duel when he invaded the Sanctuary."
+    },
+    "449": {
+      "birthplace": "Cyprus",
+      "training": "None",
+      "techniques": "Greed The Live, Sweet Chocolate",
+      "quote": "The demon bird's wings that put out the flames of life.",
+      "bio": "Rhadamanthys' direct subordinate, sworn to him forever. He tried to kill Seiya in Cocytus to steal Athena's Cloth and was killed by him."
+    },
+    "158": {
+      "birthplace": "Yugoslavia",
+      "training": "None",
+      "techniques": "Giant Hold, Big Knuckle",
+      "quote": "His single eye has the power to see the truth...",
+      "bio": "One of the Specters who entered the Sanctuary on Rhadamanthys' orders. He quickly saw through Saga's disguise, showing brains beyond brute force, and fell to Shaka."
+    },
+    "241": {
+      "birthplace": "Laos",
+      "training": "None",
+      "techniques": "Worm's Bind, Roar Blood",
+      "quote": "His tentacles drag the enemy into the depths of the earth!",
+      "bio": "He burrows through the earth at high speed and attacks with tentacles that rise under the opponent's feet. He even bound Aiolia, but was beaten by the Lightning Plasma."
+    },
+    "161": {
+      "birthplace": "Poland",
+      "training": "None",
+      "techniques": "Grand Axe Crusher",
+      "quote": "The axe blow with the greatest destructive power ever seen!",
+      "bio": "One of the strongest Specters under Rhadamanthys, a close-combat specialist. He tried to block the way to Elysium and was defeated by the Hundred Dragons of Rozan."
+    },
+    "347": {
+      "birthplace": "Germany – Freiburg (Black Forest)",
+      "training": "None",
+      "techniques": "Blood Flower Scissors",
+      "quote": "The evil flower that grows on the guillotine has an insatiable thirst for blood...!",
+      "bio": "A direct subordinate of Rhadamanthys, like Gordon. His Blood Flower Scissors form a blade over the enemy's head; he tried to stop Shiryu."
+    },
+    "418": {
+      "birthplace": "Belgium",
+      "training": "None",
+      "techniques": "Annihilation Flap",
+      "quote": "The runaway hurricane raised by the demon bird Basilisk!",
+      "bio": "He fought Seiya and his friends alongside Gordon and Queen. Counted among Hades' best warriors, he stood no chance against Shiryu's Cosmo at its peak."
+    },
+    "79": {
+      "birthplace": "Italy – Naples",
+      "training": "None",
+      "techniques": "Rolling Oar, Eddying Current Crusher",
+      "quote": "Guardian of the river between life and death. Hell depends on his price.",
+      "bio": "Ferryman of the River Acheron, which divides the living from the Underworld. Greedy yet capable of loyalty, he is moved by Shun's pure heart; he fights Seiya and vanishes into the river."
+    },
+    "333": {
+      "birthplace": "Egypt",
+      "training": "None",
+      "techniques": "Balance of Curse, Kiss in the Darkness",
+      "quote": "The devil's harpist who composes cursed melodies.",
+      "bio": "Guardian of the 2nd Prison, where he lives with the hound Cerberus. He nearly killed Seiya and Shun with his demonic harp and was defeated by Orpheus."
+    },
+    "200": {
+      "birthplace": "Former Soviet Union – Evenk settlement",
+      "training": "None",
+      "techniques": "Greatest the Perestroika",
+      "quote": "The strong arm in action! The strongest warrior of the Underworld.",
+      "bio": "Guardian of the 3rd Prison and the strongest of the Specters. Tough against blows, he could not withstand Hyoga's absolute zero and fell before even giving his name."
+    },
+    "261": {
+      "birthplace": "Norway",
+      "training": "None",
+      "techniques": "Fire Whip, Reincarnation",
+      "quote": "Guilty or innocent? The judge of hell who honours silence.",
+      "bio": "He presides over the Court of Judgement in the 1st Prison, weighing the sins of the dead. He values silence above all; he cornered Seiya and Shun and was killed by Kanon."
+    },
+    "361": {
+      "birthplace": "Madagascar",
+      "training": "None",
+      "techniques": "Rolling Bomber Stone",
+      "quote": "A mighty warrior who hurls huge rocks with the power of his mind!",
+      "bio": "Guardian of the 3rd Prison, as strong as Iwan. His favourite move is hurling great rocks; he was beaten in the blink of an eye by Shiryu."
+    },
+    "334": {
+      "birthplace": "South Africa – Orange River region",
+      "training": "None",
+      "techniques": "Howling Inferno",
+      "quote": "The beast's howl summons death! Hell's loyal killer.",
+      "bio": "Guardian of the 4th Prison, the Swamp of Darkness. He prefers technique to brute force; he felled Shiryu and Hyoga but was killed by Kanon."
+    },
+    "90": {
+      "birthplace": "Cuba",
+      "training": "None",
+      "techniques": "Blood Spray, Death Messenger",
+      "quote": "The mysterious masked warrior – what is his true identity?!",
+      "bio": "One of the Specters who entered the Sanctuary with Gigant. He was killed by Saga, who took his face-covering Surplice to slip past the others."
+    },
+    "411": {
+      "birthplace": "Australia",
+      "training": "None",
+      "techniques": "Big Wall, Stand by Me",
+      "quote": "The death beetle, with the largest body in the Underworld!",
+      "bio": "Guardian of the 5th Prison, the Hell of Burning Tombs. The largest of all Specters, he fell to Kanon before he could show his secret technique."
+    },
+    "310": {
+      "birthplace": "Denmark",
+      "training": "None",
+      "techniques": "Eye of Charge, Lock the Bay",
+      "bio": "One of the Specters who invaded the Sanctuary, always at Mills' side. Like Cube, he was beaten in an instant and had his Surplice taken."
+    },
+    "278": {
+      "birthplace": "Ireland",
+      "training": "None",
+      "techniques": "Natural Teller, Earthquake Mixer",
+      "bio": "His mission was to finish off the Sanctuary after Athena's assassination. He had the bad luck of bringing up the rear: Shura struck him down and took his armour, as with Ochs."
+    },
+    "355": {
+      "birthplace": "England – Faroe Islands",
+      "training": "None",
+      "techniques": "Greatest Caution",
+      "quote": "His black wings are an invitation to death. The winged dragon who commands the Underworld.",
+      "fighting": "A blow from his right fist knocks out even a Gold Saint. Only one of the Three Judges could subdue an enemy without giving him a chance to strike back.",
+      "bio": "One of the Three Judges of the Underworld. Defying Pandora, he sent killers to the Sanctuary; he acts on instinct honed by years of battle. He ended as dust in hell's sky, taken by Kanon's suicide attack."
+    },
+    "282": {
+      "birthplace": "Norway – Oslo",
+      "training": "None",
+      "techniques": "Cosmic Marionation",
+      "quote": "A sinister shadow drawing near... a puppet master pulling the strings of your life.",
+      "fighting": "His psychic abilities let him fight without using his fists, although his punch can shatter even Hyoga's wall of ice.",
+      "bio": "One of the Three Judges, calm and rational, always calculating his next move. The only one of the three to survive, he tried to block the way to Elysium and was swallowed by the space between dimensions."
+    },
+    "9": {
+      "birthplace": "Nepal",
+      "training": "None",
+      "techniques": "Garuda Flap, Galactica Illusion",
+      "quote": "Garuda's talon strikes! A divine warrior commanding the Underworld.",
+      "fighting": "He can threaten with hand strikes but prefers throws, which make use of his body's flexibility and momentum.",
+      "bio": "One of the Three Judges and perhaps the best fighter among them. He cornered Ikki with his agility, but once the secret of his technique was found out he fell to the Phoenix's Rising Wings."
+    },
+    "325": {
+      "birthplace": "Germany – Thuringia",
+      "training": "None",
+      "techniques": "None",
+      "quote": "A witch sunk in darkness, serving a sad destiny.",
+      "bio": "Hades' sister in this life. An ordinary girl chosen by Thanatos and Hypnos, she was given the power to command the 108 Specters. Seeing Seiya and the Saints she understood her mistake, and Thanatos killed her for helping Ikki."
+    },
+    "188": {
+      "training": "None",
+      "techniques": "Eternal Drowsiness",
+      "quote": "A silent demonic god who invites humans to a sleep deeper than death.",
+      "fighting": "He removes the sense of pain and weakens the victim little by little, leading to a deep sleep with no awakening. He also has many skills as a warrior.",
+      "bio": "A god with golden eyes and hair who lives in Elysium. Hades' direct adviser alongside Thanatos, he manipulated Pandora and the Specters. He scorns humans without underestimating them; Shiryu defeated him in his God Cloth."
+    },
+    "427": {
+      "training": "None",
+      "techniques": "Terrible Providence",
+      "quote": "Death to all who cross him! A demonic god risen from mythology.",
+      "fighting": "His blows burst the opponent's body in an instant. The mere sight of the attack is enough to break the adversary's mind.",
+      "bio": "The god of death, with silver eyes and hair, Hypnos' twin and far more impatient and explosive. He struck down the five Bronze Saints in Elysium but was beaten by Seiya in his God Cloth."
+    },
+    "168": {
+      "training": "None",
+      "techniques": "Greatest Eclipse",
+      "bio": "Lord of Darkness. At each awakening his spirit chooses the body of the purest-hearted human of the age; this time, Shun. His true body sleeps in Elysium and his Surplice is an almost absolute barrier."
+    }
+  },
   "psalteriumGeorgiiFormerConstellation": "Psalterium Georgii Former Constellation",
+  "psychicBlows": "Psychic blows",
   "punarvasuHinduConstellation": "Punarvasu Hindu Constellation",
+  "punch": "Punch",
   "puppisConstellation": "Puppis Constellation",
   "purvaAshadhaHinduConstellation": "Purva Ashadha Hindu Constellation",
   "purvaBhadrapadaHinduConstellation": "Purva Bhadrapada Hindu Constellation",
@@ -470,6 +1152,32 @@
   "rank": "Rank",
   "rebirthTwo": "Saint Seiya: Rebirth 2",
   "reincarnation": "Reincarnation",
+  "relActionFigures": "Collectible figures",
+  "relAfterHades": "Story after the Hades saga",
+  "relAnimation": "Animation",
+  "relAudioDrama": "Audio drama",
+  "relBetweenSagas": "Between the sagas",
+  "relCgRetelling": "CG retelling",
+  "relDecadesLater": "Several decades later",
+  "relFallenGoldSaints": "Gold Saints fallen in the Hades saga",
+  "relGame": "Game",
+  "relGuideBook": "Official guide to the manga",
+  "relLegitimateSequel": "Legitimate sequel",
+  "relLiveAction": "Live-action adaptation",
+  "relMovie": "Film",
+  "relNeverReleased": "Unreleased material",
+  "relNovel": "Novel",
+  "relOriginalWork": "Original work",
+  "relOrigins": "Origins",
+  "relOva": "OVA",
+  "relParallelStory": "Parallel story",
+  "relRevisedEdition": "Revised edition",
+  "relSameSettingOtherStory": "Another story of the same war",
+  "relSideStory": "Side story",
+  "relSpinOff": "Spin-off",
+  "relWesternAdaptation": "Western adaptation",
+  "relYearsBefore": "A few years earlier",
+  "relYearsLater": "Years later",
   "representative": "Representative",
   "reriseOfPoseidon": "Rerise of Poseidon",
   "ressurectedMariners": "Ressurected Mariners",
@@ -484,7 +1192,10 @@
   "rohiniHinduConstellation": "Rohini Hindu Constellation",
   "rosaFormerConstellation": "Rosa Former Constellation",
   "sacredsword": "Sacred Sword",
+  "sagaHades": "Hades saga",
+  "sagaPoseidon": "Poseidon saga",
   "sagaResageOfAmbition": "Saga! Presage of Ambition",
+  "sagaSanctuary": "Twelve Houses saga",
   "sagittaAustralisFormerConstellation": "Sagitta Australis Former Constellation",
   "sagittaConstellation": "Sagitta Constellation",
   "sagittariusConstellation": "Sagittarius Constellation",
@@ -503,12 +1214,15 @@
   "sceptrumBrandenburgicumFormerConstellation": "Sceptrum Brandenburgicum Former Constellation",
   "sceptrumEtManusIustitiaeFormerConstellation": "Sceptrum Et Manus Iustitiae Former Constellation",
   "schemeBy": "Scheme by",
+  "schemeDiagram": "Diagram of the parts and how the armour is worn",
+  "schemesCount": "Schemes on the site",
   "sciurusVolansFormerConstellation": "Sciurus Volans Former Constellation",
   "scorpiusConstellation": "Scorpius Constellation",
   "sculptorConstellation": "Sculptor Constellation",
   "scutumConstellation": "Scutum Constellation",
   "search": "Search",
   "secondClass": "Second Class",
+  "secretTechniques": "Secret techniques",
   "select": "Select",
   "series": "Series",
   "serpensConstellation": "Serpens Constellation",
@@ -531,6 +1245,7 @@
   "soldiers": "Soldiers",
   "soma": "Soma",
   "soulOfGold": "Soul of Gold",
+  "sourceTaizen": "Profile: Taizen encyclopedia, p. {page}",
   "spear": "Spear",
   "specters": "Specters",
   "spirits": "Spirits",
@@ -649,11 +1364,13 @@
   "theLostCanvasGaiden": "The Lost Canvas - Gaiden",
   "thirdClass": "Third Class",
   "thronesAngel": "Thrones Angel",
+  "throwing": "Throw",
   "thunderclap": "Thunderclap",
   "tigrisFormerConstellation": "Tigris Former Constellation",
   "time": "Time",
   "timeOdyssey": "Time Odyssey",
   "titans": "{count, plural, one {Titan} other {Titans}}",
+  "trainingPlace": "Training ground",
   "triangulumAustraleConstellation": "Triangulum Australe Constellation",
   "triangulumConstellation": "Triangulum Constellation",
   "triangulumMajusFormerConstellation": "Triangulum Majus Former Constellation",
@@ -681,6 +1398,7 @@
   "v3": "Version 3",
   "v4": "Version 4",
   "v5": "Version 5",
+  "vampire": "{count, plural, one {Vampire} other {Vampires}}",
   "vanaheimChamberOfHeroes": "Vanaheim (Chamber Of Heroes)",
   "velaConstellation": "Vela Constellation",
   "vespaFormerConstellation": "Vespa Former Constellation",
@@ -697,8 +1415,10 @@
   "warcry": "Warcry",
   "warriors": "Warriors",
   "warriorsOfTheFinalHolyBattle": "Warriors of the Final Holy Battle",
+  "weaponTechnique": "Weapon technique",
   "weapons": "Weapons",
   "weiChineseConstellation": "Wei Chinese Constellation",
+  "weight": "Weight",
   "whip": "Whip",
   "wisdomAngel": "Wisdom Angel",
   "witch": "Witch",
@@ -712,6 +1432,7 @@
   "xinChineseConstellation": "Xin Chinese Constellation",
   "xingChineseConstellation": "Xing Chinese Constellation",
   "xuChineseConstellation": "Xu Chinese Constellation",
+  "yearsOld": "{age} years",
   "yiChineseConstellation": "Yi Chinese Constellation",
   "yoroigear": "Yoroi-Gear",
   "zetaStar": "Zeta Star",

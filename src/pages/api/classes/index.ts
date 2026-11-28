@@ -115,6 +115,36 @@ function getTotalOnlyBy(name: string) {
   else if (name === "specters" || name === "faceless") return 108;
 }
 
+export interface ClassFacts {
+  deity?: string;
+  armor?: string;
+  groups: number;
+  schemes: number;
+}
+
+function mostCommon(values: string[]): string | undefined {
+  const counts = new Map<string, number>();
+  values.forEach((value) => counts.set(value, (counts.get(value) ?? 0) + 1));
+  return [...counts.entries()].sort((a, b) => b[1] - a[1])[0]?.[0];
+}
+
+/**
+ * Figures shown in the class introduction: its deity, the name of its armour
+ * (the most common one among its groups) and how much of it the site covers.
+ *
+ * @example getClassFacts({ id: "saints", name: "saints", god: "582" }).armor // "cloth"
+ */
+export function getClassFacts(classData: { id: string; god: string }): ClassFacts {
+  const classGroups = groupsJson.filter((group) => group.class === classData.id);
+  const groupIds = new Set(classGroups.map((group) => group.id));
+  return {
+    deity: namesJson.find((name) => name.id === classData.god)?.name,
+    armor: mostCommon(classGroups.map((group) => group.cloth).filter(Boolean)),
+    groups: classGroups.length,
+    schemes: saintsJson.filter((saint) => groupIds.has(saint.group)).length,
+  };
+}
+
 export function getItemsByPage(data: any[], page: number) {
   if (page) {
     const currentIndex = page * 12 - 12;
@@ -220,6 +250,7 @@ export function getSaintsByClass(
     ...getContentByPage(groups, `${p || 1}`),
     totalRevealed,
     totalSaints,
+    facts: getClassFacts(classData),
   };
 }
 

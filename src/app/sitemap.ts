@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/teogonia",
     "/artists",
     "/history",
+    "/diagram",
     "/about",
   ].map((path) => ({
     url: `${baseUrl}${path}`,

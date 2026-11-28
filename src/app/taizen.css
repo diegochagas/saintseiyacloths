@@ -1,0 +1,555 @@
+/*
+ * Encyclopedia Taizen look: grey halftone paper, black title plates, [Ficha] boxes,
+ * spiky catchphrase balloons and the class tabs sticking out of the page edge.
+ * Tailwind handles layout; these classes carry what utilities can't (clip paths,
+ * leaders, keyframes).
+ */
+:root {
+  --tz-ink: #1a1a1a;
+  --tz-paper: #d4d4d4;
+  --tz-paper-light: #ececec;
+  --tz-tab: #9a9a9a;
+  --tz-accent: #eab308;
+}
+
+.tz-paper {
+  background-color: var(--tz-paper);
+  background-image: radial-gradient(rgba(0, 0, 0, 0.09) 1px, transparent 1.3px);
+  background-size: 5px 5px;
+}
+
+.tz-page {
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25), 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.tz-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.tz-serif {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+/* Black plate with the four corner ornaments, over the white name box. */
+.tz-plate {
+  border: 3px solid var(--tz-ink);
+  background: #fff;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.35);
+}
+
+.tz-plate-top {
+  position: relative;
+  background: var(--tz-ink);
+  color: #fff;
+  padding: 0.6rem 2.2rem;
+  text-align: center;
+}
+
+.tz-plate-top::before,
+.tz-plate-top::after {
+  content: "✦";
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.tz-plate-top::before {
+  left: 0.6rem;
+}
+
+.tz-plate-top::after {
+  right: 0.6rem;
+}
+
+/* [Ficha]: rounded black box, label tab on top, dotted leaders between key and value. */
+.tz-ficha {
+  position: relative;
+  background: var(--tz-ink);
+  color: #fff;
+  border-radius: 0 0.9rem 0.9rem 0.9rem;
+  padding: 1rem 1rem 1.1rem;
+  margin-top: 1.6rem;
+}
+
+.tz-ficha-label {
+  position: absolute;
+  top: -1.55rem;
+  left: 0;
+  background: var(--tz-ink);
+  border-radius: 0.5rem 0.5rem 0 0;
+  padding: 0.1rem 0.7rem 0;
+}
+
+.tz-leader {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.tz-leader dt::before {
+  content: "• ";
+}
+
+.tz-leader dt {
+  flex: none;
+  white-space: nowrap;
+}
+
+.tz-leader .tz-dots {
+  flex: 1 1 1rem;
+  min-width: 1rem;
+  border-bottom: 1px dotted rgba(255, 255, 255, 0.75);
+  transform: translateY(-0.25em);
+}
+
+.tz-leader dd {
+  text-align: right;
+}
+
+.tz-leader-long {
+  flex-wrap: wrap;
+}
+
+.tz-leader-long dd {
+  flex-basis: 100%;
+  max-width: 100%;
+  padding-left: 0.8rem;
+}
+
+/* "Habilidades de luta" box and section label pills. */
+.tz-box {
+  border: 3px solid var(--tz-ink);
+  background: #fff;
+}
+
+.tz-pill {
+  display: inline-block;
+  background: var(--tz-ink);
+  color: #fff;
+  border-radius: 999px;
+  padding: 0.15rem 0.9rem;
+}
+
+.tz-strip {
+  display: inline-block;
+  background: var(--tz-ink);
+  color: #fff;
+  border-radius: 0.5rem;
+  padding: 0.2rem 0.8rem;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+}
+
+/* Catchphrase balloon: the jagged octagon of the book. */
+.tz-burst {
+  background: #fff;
+  clip-path: polygon(6% 4%, 50% 0, 94% 5%, 100% 30%, 96% 52%, 100% 78%, 92% 96%, 52% 100%, 8% 95%, 0 70%, 5% 48%, 0 22%);
+  padding: 1.6rem 1.5rem;
+  text-align: center;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+.tz-burst-wrap {
+  filter: drop-shadow(0 0 0 #000) drop-shadow(2px 0 0 #000) drop-shadow(-2px 0 0 #000)
+    drop-shadow(0 2px 0 #000) drop-shadow(0 -2px 0 #000);
+}
+
+.tz-dropcap::first-letter {
+  float: left;
+  font-size: 3.1em;
+  line-height: 0.85;
+  padding: 0.05em 0.08em 0 0;
+}
+
+.tz-caption::before {
+  content: "▲ ";
+  font-size: 0.7em;
+}
+
+/* Class tabs: stick out of the page edge on wide screens, a strip on top otherwise. */
+.tz-tab {
+  display: block;
+  background: var(--tz-tab);
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  line-height: 1.1;
+  padding: 0.5rem 0.6rem;
+  white-space: nowrap;
+  text-align: left;
+  transition: transform 0.2s ease, background-color 0.2s ease, padding 0.2s ease;
+}
+
+/* Heading between groups of tabs (media on History, kind of artist on Artists). */
+.tz-tab-group {
+  color: var(--tz-ink);
+  text-transform: uppercase;
+  font-size: 0.65rem;
+  white-space: nowrap;
+  padding: 0.5rem 0.4rem 0.1rem;
+  border-bottom: 2px solid var(--tz-ink);
+}
+
+.tz-rail-right .tz-tab-group {
+  text-align: right;
+}
+
+.tz-tab:hover,
+.tz-tab:focus-visible {
+  background: #555;
+}
+
+.tz-tab[aria-current="true"] {
+  background: var(--tz-ink);
+}
+
+@media (min-width: 1280px) {
+  .tz-rail-left .tz-tab,
+  .tz-rail-right .tz-tab {
+    white-space: normal;
+  }
+
+  .tz-rail-left .tz-tab {
+    border-radius: 0 0.5rem 0.5rem 0;
+    transform: translateX(-0.5rem);
+    padding-left: 1rem;
+  }
+
+  .tz-rail-right .tz-tab {
+    border-radius: 0.5rem 0 0 0.5rem;
+    transform: translateX(0.5rem);
+    padding-right: 1rem;
+    text-align: right;
+  }
+
+  .tz-rail-left .tz-tab:hover,
+  .tz-rail-left .tz-tab[aria-current="true"],
+  .tz-rail-right .tz-tab:hover,
+  .tz-rail-right .tz-tab[aria-current="true"] {
+    transform: translateX(0);
+  }
+}
+
+.tz-strip-scroll {
+  scrollbar-width: thin;
+  scroll-snap-type: x proximity;
+}
+
+.tz-strip-scroll .tz-tab {
+  border-radius: 0 0 0.5rem 0.5rem;
+  scroll-snap-align: center;
+}
+
+/* Scheme panels (manga frames). */
+.tz-panel {
+  border: 2px solid var(--tz-ink);
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+a.tz-panel:hover,
+a:hover > .tz-panel,
+.tz-panel-hover:hover {
+  transform: translateY(-4px) rotate(-0.4deg);
+  box-shadow: 6px 8px 0 rgba(0, 0, 0, 0.3);
+}
+
+.tz-panel[aria-current="true"] {
+  outline: 4px solid var(--tz-accent);
+  outline-offset: 2px;
+}
+
+/* Footer: statue strip fading into black. */
+.tz-footer-statues {
+  background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0) 55%, #000 100%), url("/banners/footer-statues.jpg");
+  background-size: cover;
+  background-position: center top;
+  aspect-ratio: 1688 / 390;
+  min-height: 140px;
+  max-height: 420px;
+  width: 100%;
+}
+
+/* Motion */
+@keyframes tz-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes tz-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.6) rotate(-6deg);
+  }
+  70% {
+    transform: scale(1.06) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes tz-radar {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tz-flip {
+  from {
+    opacity: 0;
+    transform: perspective(1400px) rotateY(-10deg) translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.tz-rise {
+  animation: tz-rise 0.5s ease both;
+  animation-delay: calc(var(--tz-i, 0) * 70ms);
+}
+
+.tz-pop {
+  animation: tz-pop 0.55s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+  animation-delay: 0.35s;
+}
+
+.tz-flip {
+  animation: tz-flip 0.6s ease both;
+  transform-origin: left center;
+}
+
+.tz-radar-shape {
+  transform-origin: center;
+  transform-box: fill-box;
+  animation: tz-radar 0.8s cubic-bezier(0.2, 1.2, 0.4, 1) 0.3s both;
+}
+
+/* Scroll reveal: elements start hidden only once JS has marked them. */
+.tz-reveal[data-reveal="hidden"] {
+  opacity: 0;
+  transform: translateY(22px);
+}
+
+.tz-reveal {
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tz-rise,
+  .tz-pop,
+  .tz-flip,
+  .tz-radar-shape {
+    animation: none;
+  }
+
+  .tz-reveal,
+  .tz-reveal[data-reveal="hidden"] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .tz-tab,
+  .tz-panel {
+    transition: none;
+  }
+}
+
+/* Correlation diagram (/diagram): starry sky, red original-manga block on the left,
+   era bands with the related works on the right, each tied by a coloured arrow. */
+.dg-sky {
+  background-color: #0b1030;
+  background-image: radial-gradient(1px 1px at 20% 30%, #fff 50%, transparent 51%),
+    radial-gradient(1px 1px at 70% 10%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 40% 80%, #cdd6ff 50%, transparent 51%),
+    radial-gradient(1px 1px at 90% 60%, #fff 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 10% 70%, #ffe9b0 50%, transparent 51%),
+    linear-gradient(160deg, #0b1030 0%, #2a1a5e 55%, #0a1f4d 100%);
+  background-size: 260px 260px, 340px 340px, 420px 420px, 300px 300px, 380px 380px, auto;
+}
+
+.dg-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.dg-column-title {
+  text-transform: uppercase;
+  font-size: 1.25rem;
+  text-align: center;
+}
+
+.dg-others-title {
+  display: none;
+}
+
+.dg-original-card {
+  display: block;
+  background: #e11d1d;
+  border: 4px solid #fff;
+  padding: 1.25rem;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(225, 29, 29, 0.6);
+  transition: transform 0.25s ease;
+}
+
+.dg-original-card:hover {
+  transform: scale(1.02);
+}
+
+.dg-media {
+  display: inline-block;
+  background: #fff;
+  color: #111;
+  font-size: 0.65rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 0.05rem 0.4rem;
+  border-radius: 0.2rem;
+  margin-bottom: 0.3rem;
+}
+
+.dg-eras {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dg-era {
+  border-top: 2px solid rgba(255, 255, 255, 0.7);
+  padding-top: 0.75rem;
+}
+
+.dg-era-title {
+  background: #000;
+  border-radius: 45% 55% 50% 50% / 60% 55% 45% 40%;
+  padding: 1rem 1.5rem;
+  text-align: center;
+  max-width: 22rem;
+  margin: 0 auto 1rem;
+}
+
+.dg-works {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1.4rem 1rem;
+}
+
+.dg-work {
+  position: relative;
+  padding-top: 1.35rem;
+}
+
+.dg-relation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0.9rem;
+  font-size: 0.7rem;
+  font-weight: 800;
+  line-height: 1.2rem;
+  color: var(--dg-color);
+  filter: brightness(1.7);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  border-bottom: 3px solid var(--dg-color);
+}
+
+.dg-relation::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -6px;
+}
+
+.dg-work::after {
+  content: "";
+  position: absolute;
+  top: 0.85rem;
+  right: 0.2rem;
+  border: 6px solid transparent;
+  border-top-color: var(--dg-color);
+  filter: brightness(1.7);
+}
+
+.dg-cover {
+  flex: none;
+  width: 4.5rem;
+  height: auto;
+  align-self: flex-start;
+  border: 2px solid #fff;
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.5);
+}
+
+.dg-cover-original {
+  display: block;
+  width: 9rem;
+  height: auto;
+  margin: 0 auto 0.75rem;
+  border: 3px solid #fff;
+}
+
+.dg-card {
+  display: flex;
+  gap: 0.75rem;
+  height: 100%;
+  background: var(--dg-color);
+  padding: 0.75rem;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dg-card:hover,
+.dg-card:focus-visible {
+  transform: translate(-2px, -3px);
+  box-shadow: 8px 9px 0 rgba(0, 0, 0, 0.5);
+}
+
+@media (min-width: 900px) {
+  .dg-layout {
+    grid-template-columns: 17rem minmax(0, 1fr);
+    column-gap: 2rem;
+  }
+
+  .dg-others-title {
+    display: block;
+  }
+
+  .dg-original {
+    position: sticky;
+    top: 11rem;
+    align-self: start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dg-card,
+  .dg-original-card {
+    transition: none;
+  }
+}

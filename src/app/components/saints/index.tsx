@@ -12,11 +12,11 @@ export default function Saints({ data }: SaintsProps) {
   return (
     <div className="flex flex-wrap gap-4 justify-center" data-testid="saints">
       {data.map((item) => (
-        <div key={item.id} className="border-2 border-black p-1">
-          <h4 className="uppercase text-center">
+        <div key={item.id} className="tz-panel p-1 tz-rise">
+          <h4 className="tz-display uppercase text-center text-xs bg-neutral-900 text-white px-2 py-1 mb-1">
             {t(item.name, { count: 2 })}
           </h4>
-          <ul className="flex flex-wrap gap-4 justify-center">
+          <ul className="flex flex-wrap gap-4 justify-center p-1">
             {item.saints && item.saints.length > 0 ? (
               item.saints?.map((saint: SaintProps) => (
                 <ListItem

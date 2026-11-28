@@ -4,20 +4,23 @@ import { useState } from "react";
 import Table from "../components/table";
 import { useTranslations } from "next-intl";
 import { usePagedRoute } from "../hooks/use-paged-route";
-import { useClassResults, useClassTabs } from "./use-classes-table";
+import ClassIntro from "./class-intro";
+import { useClassEdgeTabs } from "../components/taizen/class-rail";
+import { useClassResults } from "./use-classes-table";
 
 export default function Classes() {
   const t = useTranslations();
   const [errorMessage, setErrorMessage] = useState<string>("");
   const { activeTab, currentPage, handlePageChange, handleTabChange } = usePagedRoute("classes", "saints");
-  const tabs = useClassTabs(setErrorMessage);
+  const edgeTabs = useClassEdgeTabs();
   const results = useClassResults(activeTab, currentPage, handlePageChange, setErrorMessage);
 
   return (
     <Table
       title={t("classes")}
       tabsTitle={t("class")}
-      tabs={tabs}
+      edgeTabs={edgeTabs}
+      intro={<ClassIntro classId={activeTab} facts={results.facts} />}
       activeTab={activeTab}
       handleTabChange={handleTabChange}
       data={results.items}

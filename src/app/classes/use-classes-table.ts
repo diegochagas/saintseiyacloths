@@ -1,37 +1,13 @@
 import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { TabProps } from "../components/tabs";
 import { useLoading } from "../context/loading-content";
+import { ClassFacts } from "@/pages/api/classes";
 import { pagedResultsDescription, PagedResult, SetErrorMessage } from "../hooks/use-paged-route";
 
 interface ClassesResult extends PagedResult {
   totalRevealed: number;
   totalSaints: number;
-}
-
-export function useClassTabs(setErrorMessage: SetErrorMessage): TabProps[] {
-  const t = useTranslations();
-  const { setIsLoading } = useLoading();
-  const [tabs, setTabs] = useState<TabProps[]>([]);
-
-  useEffect(() => {
-    async function getTabs() {
-      try {
-        const response = await fetch(`/api/classes`);
-        const items = await response.json();
-        setTabs(items);
-        setIsLoading(false);
-      } catch (error) {
-        setErrorMessage(`${t("errorFetchingData")} ${error}`);
-      } finally {
-        setIsLoading(false);
-      }
-    }
-
-    getTabs();
-  }, [setErrorMessage, setIsLoading, t]);
-
-  return tabs;
+  facts?: ClassFacts;
 }
 
 // "saints 80 of 88 revealed": only the two classes whose full roster is known.
@@ -52,6 +28,7 @@ export function useClassResults(
   const [totalPages, setTotalPages] = useState<number>(1);
   const [leftDescription, setLeftDescription] = useState("");
   const [rightDescription, setRightDescription] = useState("");
+  const [facts, setFacts] = useState<ClassFacts>();
 
   const loadData = useCallback(async () => {
     const response = await fetch(`/api/classes/?q=${activeTab}&p=${currentPage}`);
@@ -61,6 +38,7 @@ export function useClassResults(
     setTotalPages(result.totalPages);
     setLeftDescription(pagedResultsDescription(result, t));
     setRightDescription(revealedDescription(activeTab, result, t));
+    setFacts(result.facts);
   }, [activeTab, currentPage, handlePageChange, t]);
 
   useEffect(() => {
@@ -79,5 +57,5 @@ export function useClassResults(
     fetchData();
   }, [loadData, setErrorMessage, setIsLoading, setLoadingBg, t]);
 
-  return { items, totalPages, leftDescription, rightDescription };
+  return { items, totalPages, leftDescription, rightDescription, facts };
 }

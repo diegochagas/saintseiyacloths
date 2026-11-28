@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { EB_Garamond, Inter, Rubik } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
 import "./globals.css";
+import "./taizen.css";
 import { MenuProvider } from "./context/menu-context";
 import Header from "./components/header";
 import Footer from "./components/footer";
@@ -11,6 +12,10 @@ import Loading from "./components/loading";
 import { SITE_URL } from "@/site";
 
 const inter = Inter({ subsets: ["latin"] });
+// Encyclopedia Taizen typography: heavy rounded display face for plates and tabs,
+// a book serif for the running text.
+const displayFont = Rubik({ subsets: ["latin"], weight: ["700", "800", "900"], variable: "--font-display" });
+const serifFont = EB_Garamond({ subsets: ["latin"], variable: "--font-serif" });
 
 export const metadata: Metadata = {
   title: {
@@ -66,7 +71,12 @@ export default async function RootLayout({
     <html lang={locale}>
       <head>
       </head>
-      <body className={inter.className}>
+      {/* Browser extensions (Grammarly and the like) add attributes to <body> before React
+          hydrates; without this the dev overlay reports a hydration mismatch. */}
+      <body
+        className={`${inter.className} ${displayFont.variable} ${serifFont.variable}`}
+        suppressHydrationWarning
+      >
         <NextIntlClientProvider messages={messages}>
           <MenuProvider>
             <Header />
@@ -81,7 +91,7 @@ export default async function RootLayout({
 
             <Footer />
 
-            <div className="fixed z-0 top-16 bottom-0 left-0 right-0 w-full h-full bg-[url('/banners/bg_comics.jpg')] md:bg-[url('/banners/bg_comics_pc.jpg')]" />
+            <div className="tz-paper fixed z-0 inset-0 w-full h-full" />
           </MenuProvider>
         </NextIntlClientProvider>
       </body>

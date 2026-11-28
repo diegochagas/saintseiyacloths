@@ -9,6 +9,8 @@ const routes = [
   { name: "teogonia", path: "/teogonia" },
   { name: "artists", path: "/artists" },
   { name: "history", path: "/history" },
+  { name: "diagram", path: "/diagram" },
+  { name: "saint-seiya", path: "/classes/1069" },
   { name: "about", path: "/about" },
 ];
 

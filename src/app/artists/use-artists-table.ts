@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
+import officialKinds from "../../pages/api/data/official.json";
 import { TabProps } from "../components/tabs";
+import { EdgeTab } from "../components/taizen/class-rail";
 import { useLoading } from "../context/loading-content";
 import { pagedResultsDescription, PagedResult, SetErrorMessage } from "../hooks/use-paged-route";
 
@@ -30,6 +32,27 @@ export function useArtistSubTabs(setErrorMessage: SetErrorMessage): TabProps[] {
   }, []);
 
   return subTabs;
+}
+
+interface ArtistTab extends TabProps {
+  official?: { id: string; name: string };
+}
+
+/**
+ * Edge tabs of the artists page: one per artist, grouped by kind (official, fan art,
+ * unknown) in the order of official.json.
+ *
+ * @example const edgeTabs = useArtistEdgeTabs(setErrorMessage); // [{ id: "1", label: "Masami Kurumada", group: "Official" }, …]
+ */
+export function useArtistEdgeTabs(setErrorMessage: SetErrorMessage): EdgeTab[] {
+  const t = useTranslations();
+  const artists: ArtistTab[] = useArtistSubTabs(setErrorMessage);
+
+  return officialKinds.flatMap((kind) =>
+    artists
+      .filter((artist) => (artist.official?.id ?? "0") === kind.id)
+      .map((artist) => ({ id: artist.id, label: artist.name || t("unknown"), group: t(kind.name) })),
+  );
 }
 
 export function useArtistResults(activeTab: string, currentPage: number, setErrorMessage: SetErrorMessage) {

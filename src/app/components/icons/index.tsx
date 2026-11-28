@@ -22,6 +22,7 @@ export type iconName =
   | "classes"
   | "teogonia"
   | "history"
+  | "diagram"
   | "home"
   | "news"
   | "nike"
@@ -380,6 +381,15 @@ function XIcon({ name, className }: IconRenderProps) {
   );
 }
 
+// Three linked boxes: the correlation diagram of the works.
+function DiagramIcon({ name, className, size, color }: IconRenderProps) {
+  return (
+    <svg className={className} fill={color} height={size} width={size} viewBox="0 0 24 24" data-testid={`icon-${name}`}>
+      <path d="M2 3h8v6H7v3h10V9h-3V3h8v6h-3v5h-6v1h3v6H8v-6h3v-1H5V9H2V3zm2 2v2h4V5H4zm12 0v2h4V5h-4zm-6 12v2h4v-2h-4z" />
+    </svg>
+  );
+}
+
 // One component per icon; the long SVG path data lives in ./paths.ts.
 const ICONS: Record<iconName, (props: IconRenderProps) => ReactElement> = {
   "arrow-up": ArrowUpIcon,
@@ -392,6 +402,7 @@ const ICONS: Record<iconName, (props: IconRenderProps) => ReactElement> = {
   "classes": ClassesIcon,
   "teogonia": TeogoniaIcon,
   "history": HistoryIcon,
+  "diagram": DiagramIcon,
   "home": HomeIcon,
   "news": NewsIcon,
   "nike": NikeIcon,

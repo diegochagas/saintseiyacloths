@@ -6,6 +6,7 @@ Encyclopedia of Saint Seiya cloth schemes, live at [saintseiyacloths.diegochagas
 
 ## Features
 
+- Encyclopedia Taizen layout: character sheets, class descriptions and a correlation diagram of all the works
 - Browse cloth schemes by class (Gold, Silver, Bronze, God, Specter, Marina…)
 - Filter saints by rank, group and media appearance
 - Internationalisation (next-intl) — multiple languages supported
@@ -75,7 +76,7 @@ Run e2e against a deployed URL with `BASE_URL=https://… npm run e2e`.
 
 The **source of truth is the CSVs** in `csv/data/` (`saints.csv`, `characters.csv`,
 `cloths.csv`, `groups.csv`, `classes.csv`, `ranks.csv`, `artists.csv`, `history.csv`,
-`midias.csv`, `names.csv`). They are compiled into the JSON the site serves:
+`midias.csv`, `names.csv`, `profiles.csv`). They are compiled into the JSON the site serves:
 
 ```bash
 cd csv && node csvtojson.js
@@ -93,6 +94,24 @@ Output goes to `src/pages/api/data/*.json` — never edit those by hand.
 | `ranks.json`   | Saint ranks                         |
 | `history.json` | Timeline entries                    |
 | `midias.json`  | Media appearances                   |
+
+### Encyclopedia layer
+
+The site is laid out after the Saint Seiya Encyclopedia Taizen (2001): each character page is a
+double page with name plate, "fighting skills" radar, [Ficha] box, story, the scheme and every
+other version of the character; class tabs stick out of the page edges (a scrolling strip under
+1280px).
+
+| Source | What it holds |
+| --- | --- |
+| `csv/data/profiles.csv` | One row per character: age, height, weight, birthday (`MM-DD`), blood type, radar stats (`punch,kick,weapon,psychic,throw`, 1–5), `source` (`taizen:<page>`), `portrait` (file in `public/characters/`) and `portraitSource` (history key shown as credit) |
+| `messages/*.json` → `profiles.<characterId>` | Birthplace, training ground, techniques, catchphrase (`quote`), `fighting` and `bio` |
+| `messages/*.json` → `classInfo.<classId>` | Description shown at the top of each class |
+| `csv/data/covers.csv` | Japanese-edition cover of a story (`history` id, file in `public/covers/`, `source`), stored as `<id>-<name>.<content hash>.jpg` (so a replaced cover gets a new URL and is never served from cache) at twice the displayed width (160px; 288px for the original manga), shown on its `/diagram` card |
+| `src/app/diagram/diagram-eras.ts` | Era and relation of every `history.csv` story in the `/diagram` page |
+
+Anything missing renders as "Unknown". A new `history.csv` row must be placed in
+`diagram-eras.ts`, and a new class needs a `classInfo` text; the `profiles-integrity` suite fails otherwise.
 
 UI strings and per-saint texts live in `messages/{en,es,fr,pt}.json` — every new key must
 exist in all four files.

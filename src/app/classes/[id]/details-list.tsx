@@ -2,7 +2,6 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { ReactNode } from "react";
 import { SaintProps } from "@/pages/api/classes";
-import Select from "./select";
 
 // A linked entity (artist, class). Official sites open in a new tab; internal
 // routes use <Link>; without a site only the name is shown.
@@ -19,7 +18,7 @@ function DetailLinkName({ link }: { link: DetailLink }) {
   if (link.official) {
     return (
       <a
-        className="hover:font-bold"
+        className="underline decoration-dotted hover:text-yellow-400"
         href={link.site}
         target="_blank"
         rel="noopener noreferrer"
@@ -29,7 +28,7 @@ function DetailLinkName({ link }: { link: DetailLink }) {
     );
   }
   return (
-    <Link className="hover:font-bold" href={link.site}>
+    <Link className="underline decoration-dotted hover:text-yellow-400" href={link.site}>
       {link.name}
     </Link>
   );
@@ -39,10 +38,11 @@ function DetailItem({ title, children }: { title: string; children?: ReactNode }
   const t = useTranslations();
 
   return (
-    <li className="list-disc">
-      <h6 className="font-bold text-lg">{t(title)}</h6>
-      {children}
-    </li>
+    <div className="tz-leader">
+      <dt>{t(title)}</dt>
+      <span className="tz-dots" aria-hidden="true" />
+      <dd>{children || t("unknown")}</dd>
+    </div>
   );
 }
 
@@ -95,17 +95,6 @@ function ClassItem({ saint }: { saint: SaintProps }) {
   );
 }
 
-// Other versions of the same character, as a <select> that navigates between them.
-function OtherVersionsItem({ saint }: { saint: SaintProps }) {
-  if (!saint.others || saint.others.length <= 1) return null;
-
-  return (
-    <DetailItem title="otherVersions">
-      <Select options={saint.others} defaultOption={saint.id} />
-    </DetailItem>
-  );
-}
-
 // Shown only when the cloth debuted in a different story than this saint version.
 function ClothReleaseItem({ saint }: { saint: SaintProps }) {
   const t = useTranslations();
@@ -122,13 +111,15 @@ export default function DetailsList({ saint }: { saint: SaintProps }) {
   const t = useTranslations();
 
   return (
-    <ul className="flex flex-col gap-2 ml-4 mt-10">
-      <DetailItem title="god">{saint.god?.name}</DetailItem>
-      <ClassItem saint={saint} />
-      {saint.rank && <DetailItem title="rank">{t(saint.rank || "unknown")}</DetailItem>}
-      <ArtistItems saint={saint} />
-      <OtherVersionsItem saint={saint} />
-      <ClothReleaseItem saint={saint} />
-    </ul>
+    <section className="tz-ficha" data-testid="scheme-details">
+      <h2 className="tz-ficha-label tz-display text-lg">[{t("saintClothScheme")}]</h2>
+      <dl>
+        <DetailItem title="god">{saint.god?.name}</DetailItem>
+        <ClassItem saint={saint} />
+        <DetailItem title="rank">{saint.rank ? t(saint.rank) : undefined}</DetailItem>
+        <ArtistItems saint={saint} />
+        <ClothReleaseItem saint={saint} />
+      </dl>
+    </section>
   );
 }

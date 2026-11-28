@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { TabProps } from "../components/tabs";
+import { EdgeTab } from "../components/taizen/class-rail";
 import { useLoading } from "../context/loading-content";
 import { pagedResultsDescription, PagedResult, SetErrorMessage } from "../hooks/use-paged-route";
 
@@ -32,6 +33,26 @@ export function useHistoryTabs(setErrorMessage: SetErrorMessage) {
   }, [setErrorMessage, setIsLoading, t]);
 
   return { tabs, subTabs };
+}
+
+interface StoryTab extends TabProps {
+  midia?: { id: string };
+}
+
+/**
+ * Edge tabs of the history page: one per story, grouped by media in the order of midias.csv.
+ *
+ * @example const edgeTabs = useHistoryEdgeTabs(setErrorMessage); // [{ id: "1", label: "Classic", group: "Manga" }, …]
+ */
+export function useHistoryEdgeTabs(setErrorMessage: SetErrorMessage): EdgeTab[] {
+  const t = useTranslations();
+  const { tabs, subTabs } = useHistoryTabs(setErrorMessage);
+
+  return tabs.flatMap((media) =>
+    (subTabs as StoryTab[])
+      .filter((story) => story.midia?.id === media.id)
+      .map((story) => ({ id: story.id, label: t(story.name), group: t(media.name) })),
+  );
 }
 
 export function useHistoryResults(

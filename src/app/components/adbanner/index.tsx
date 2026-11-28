@@ -10,7 +10,8 @@ export default function AdBanner({
   className = "",
 }: AdBannerProps) {
   return (
-    <section className={`max-w-7xl bg-white w-full ${className}`}>
+    // No background: an unfilled slot must not show as a blank white block on the paper.
+    <section className={`max-w-7xl w-full ${className}`}>
       {process.env.NODE_ENV === "production" ? (
         <AdBannerContent
           dataAdFormat="auto"
@@ -18,7 +19,13 @@ export default function AdBanner({
           dataAdSlot={dataAdSlot}
         />
       ) : (
-        <div className={`h-44 ${className}`} data-testid="ad-banner" />
+        // Dev stand-in for the ad, outlined and labelled so it reads as a placeholder.
+        <div
+          className="h-24 border-2 border-dashed border-black/30 flex items-center justify-center text-xs uppercase text-black/40"
+          data-testid="ad-banner"
+        >
+          ad slot {dataAdSlot}
+        </div>
       )}
     </section>
   );

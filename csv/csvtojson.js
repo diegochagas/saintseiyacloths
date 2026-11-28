@@ -5,11 +5,13 @@ const files = [
   "artists",
   "characters",
   "classes",
+  "covers",
   "cloths",
   "groups",
   "history",
   "midias",
   "names",
+  "profiles",
   "ranks",
   "saints",
 ];
