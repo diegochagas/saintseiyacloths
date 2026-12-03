@@ -60,6 +60,12 @@ describe("saints data", () => {
     expect(danglingRefs(field, valid)).toEqual([]);
   });
 
+  // names.csv and characters.csv give id 504 different meanings ("Albafica" vs
+  // "Camelopardalis Saint"), which once labelled this unnamed silver saint "Albafica".
+  it("the unnamed Camelopardalis saint has no name", () => {
+    expect(saints.find((saint) => saint.id === "588")?.name).toBe("");
+  });
+
   it("every saint belongs to an existing group", () => {
     const orphans = saints
       .filter((saint) => !groupIds.has(saint.group))
