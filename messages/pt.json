@@ -216,7 +216,8 @@
     "451": "Sillas é o servo mais fiel de Lamech, que executa suas ordens e desejos. Sua principal missão é derrotar os Cavaleiros de Atena em um combate limpo, por isso, assim como seus inimigos, ele veste uma Armadura Sagrada. Sillas aparece em alguns mapas do jogo como um field boss e também aparece no evento semanal Névoa Vermelha, como um boss voador gigante.\nO nome Sillas (ou Silas, transliteração possível) não aparece em nenhuma mitologia clássica. Mas há algumas hipóteses sobre o sentido simbólico do nome e do papel dele: Referência bíblica — Silas foi um companheiro de Paulo nas viagens missionárias (Atos dos Apóstolos), que era fiel, obediente e espiritual — o que se encaixa no papel de 'servo leal'. Origem linguística — Sillas pode derivar de Silvanus (latim), o deus romano das florestas, ou de Silenus, o sátiro sábio que acompanhava Dionísio. Ambos representam servos de divindades maiores, com traços de devoção e força.\nNo contexto de Saint Seiya Online, Sillas parece ser um tipo de Cavaleiro fiel ao deus do nada, refletindo a estrutura típica de Saint Seiya.",
     "537": "Seu nome e Sapuris são referências ao vilão Kefka Palazzo do jogo Final Fantasy VI, que, por sua vez, recebeu seu nome em homenagem ao escritor Franz Kafka, conhecido por suas obras surreais e de humor negro. Importante destacar que o nome e a Sapuris do Espectro foram atribuídos pela versão brasileira do Saint Seiya Online e não são mencionados no original chinês ou na Enciclopédia Taizen; ambos o identificam apenas pela sua Estrela Maligna.",
     "628": "Tornado é o guerreiro elemental revivido por Hades para tomar a cabeça de Atena. Esse guerreiro superou o controle do imperador do submundo e seguiu seu próprio caminho nesta nova era. Sob a tutela de Shion de Áries, ele recebeu uma Armadura de e combinou seus misteriosos poderes elementais com o cosmo, tornando-se um fiel cavaleiro de Atena. Hoje, ele dedica sua vida a passar seus conhecimentos aos jovens cavaleiros para proteger a deusa Atena e a paz na Terra.",
-    "680": "Frey é um personagem que existe apenas no filme Saint Seiya: A Batalha dos Deuses. Após a criação da saga de Asgard para o anime, ele e outros personagens foram removidos da continuidade. Este personagem se assemelha a Alexei, um dos Guerreiros Azuis, especialmente na aparência."
+    "680": "Frey é um personagem que existe apenas no filme Saint Seiya: A Batalha dos Deuses. Após a criação da saga de Asgard para o anime, ele e outros personagens foram removidos da continuidade. Este personagem se assemelha a Alexei, um dos Guerreiros Azuis, especialmente na aparência.",
+    "1207": "Na história \"Legend of Asgard\" do jogo Saint Seiya: Rebirth, Mime é revivido pela deusa Freyin e agora veste uma \"Legendary God Robe\". A Toei Animation enviou o settei usado na produção do personagem."
   },
   "current": "Dilúvio",
   "custosMessiumFormerConstellation": "Antiga Constelação de Custos Messium",
@@ -404,6 +405,8 @@
   "leaf": "Folha",
   "legendOfCrimsonYouth": "A Lenda dos Defensores de Atena",
   "legendOfSanctuary": "A Lenda do Santuário",
+  "legendaryGodRobe": "Robe Divina Lendária",
+  "legendaryGodWarriors": "Guerreiros Deuses Lendários",
   "legionOfDisaster": "Batalhão do Desastre",
   "legionOfFear": "Batalhão do Medo",
   "legionOfFire": "Batalhão do Fogo Vermelho",

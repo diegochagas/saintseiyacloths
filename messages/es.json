@@ -216,7 +216,8 @@
     "451": "Sillas es el siervo más fiel de Lamech, encargado de cumplir sus órdenes y deseos. Su misión principal es derrotar a los Caballeros de Atenea en un combate justo; por ello, al igual que sus enemigos, viste una Armadura Sagrada. Sillas aparece en algunos mapas del juego como field boss y también en el evento semanal Niebla Roja como un jefe volador gigante\nEl nombre Sillas (o Silas, transliteración posible) no aparece en ninguna mitología clásica. Sin embargo, existen algunas hipótesis sobre el significado simbólico de su nombre y su papel: Referencia bíblica — Silas fue compañero de Pablo en sus viajes misioneros (Hechos de los Apóstoles), conocido por su fidelidad, obediencia y espiritualidad — lo que encaja con el papel de 'siervo leal.' Origen lingüístico — Sillas puede derivar de Silvanus (latín), el dios romano de los bosques, o de Silenus, el sátiro sabio que acompañaba a Dionisio. Ambos representan siervos de divinidades mayores, con rasgos de devoción y fuerza.\nEn el contexto de Saint Seiya Online, Sillas parece ser un tipo de Caballero fiel al dios de la nada, reflejando la estructura típica de Saint Seiya.",
     "537": "Su nombre y Surplice son referencias al villano Kefka Palazzo del juego Final Fantasy VI, quien a su vez recibió su nombre en honor al escritor Franz Kafka, conocido por sus obras surrealistas y de humor negro. Es importante mencionar que el nombre y el Surplice del Espectro fueron atribuidos en la versión brasileña de Saint Seiya Online, y no se mencionan en el original chino ni en la enciclopedia Taizen; ambos lo identifican solo por su Estrella Maligna.",
     "628": "Tornado y el guerrero elemental revivido por Hades con el fin de tomar la cabeza de Atenea, pero este guerrero superó el control del emperador del inframundo y siguió su propio camino en esta nueva era. Bajo la tutela de Shion de Aries, adquirió una Cloth y combinó sus misteriosos poderes elementales con el cosmos, convirtiéndose en un fiel Santo de Atenea. Hoy, dedica su vida a transmitir sus conocimientos a los jóvenes Santos para proteger a la diosa Atenea y la paz en la Tierra.",
-    "680": "Frey es un personaje que solo existe en la película Saint Seiya: La Batalla Ardiente de los Dioses. Tras la creación de la saga de Asgard para el anime, él y otros personajes fueron eliminados de la continuidad. Este personaje se asemeja a Alexei, uno de los Guerreros Azules, especialmente en apariencia, y la relación de Frey con Freya inspiró a Natassia, la hermana de Alexei. Debido a esto, se reunieron en esta API."
+    "680": "Frey es un personaje que solo existe en la película Saint Seiya: La Batalla Ardiente de los Dioses. Tras la creación de la saga de Asgard para el anime, él y otros personajes fueron eliminados de la continuidad. Este personaje se asemeja a Alexei, uno de los Guerreros Azules, especialmente en apariencia, y la relación de Frey con Freya inspiró a Natassia, la hermana de Alexei. Debido a esto, se reunieron en esta API.",
+    "1207": "En la historia \"Legend of Asgard\" del juego Saint Seiya: Rebirth, Mime es revivido por la diosa Freyin y ahora porta una \"Legendary God Robe\". Toei Animation envió el settei usado para la producción del personaje."
   },
   "current": "Corriente",
   "custosMessiumFormerConstellation": "Constelación Antigua de Custos Messium",
@@ -403,6 +404,8 @@
   "leaf": "Hoja",
   "legendOfCrimsonYouth": "Leyenda de la Juventud Carmesí",
   "legendOfSanctuary": "Leyenda del Santuario",
+  "legendaryGodRobe": "Robe Divina Legendaria",
+  "legendaryGodWarriors": "Guerreros Divinos Legendarios",
   "legionOfDisaster": "Legión del Desastre",
   "legionOfFear": "Legión del Miedo",
   "legionOfFire": "Legión del Fuego",
