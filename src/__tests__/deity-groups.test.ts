@@ -86,3 +86,35 @@ describe("fallen angels", () => {
     expect(saints.find((saint) => saint.id === "779")?.god).toBe("28");
   });
 });
+
+describe("jewels", () => {
+  const jewels = classes.find((entry) => entry.id === "jewels")!;
+  const category = (id: string) => groups.find((group) => group.id === id)?.name;
+  const rankOf = (id: string) => saints.find((saint) => saint.id === id)?.rank;
+
+  it("have Garnet as Deity, not counted among the groups", () => {
+    expect(category("garnet-vampire")).toBe("deity");
+    expect(saintIds("garnet-vampire")).toEqual(["158"]);
+    expect(rankOf("158")).toBe("9"); // god
+    expect(getClassFacts(jewels)).toMatchObject({ deity: "Garnet", groups: 2 });
+  });
+
+  it("have Krest as the representative", () => {
+    expect(category("garnet-jewels-leader")).toBe("representative");
+    expect(saintIds("garnet-jewels-leader")).toEqual(["262"]);
+    expect(rankOf("262")).toBe("31"); // representative
+  });
+});
+
+describe("satellites", () => {
+  it("list the Witch of the Moon (Hecate) right after the Captain", () => {
+    const order = groups.filter((group) => group.class === "satellites").map((group) => group.id);
+    expect(order).toEqual([
+      "artemis-gods",
+      "artemis-satellite-representative",
+      "artemis-satellite-captain",
+      "artemis-witch",
+      "artemis-satellites",
+    ]);
+  });
+});

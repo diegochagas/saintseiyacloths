@@ -24,9 +24,9 @@ ares-mars-heavenly-kings,martians,fourHeavenlyKingsOfMars,galaxy
 ares-mars-martians,martians,martians,galaxy
 ares-mars-soldiers,martians,soldiers,galaxy
 artemis-gods,satellites,deity,
-artemis-witch,satellites,witchOfTheMoon,
 artemis-satellite-representative,satellites,representative,
 artemis-satellite-captain,satellites,captain,
+artemis-witch,satellites,witchOfTheMoon,
 artemis-satellites,satellites,satellites,
 arthur-gladiators-king,gladiators,king,sacredsword
 arthur-gladiators,gladiators,gladiators,sacredsword
@@ -314,8 +314,8 @@ eris-dryads,dryads,dryads,leaf
 eris-ghost-saints-1,dryads,ghostFive,leaf
 eris-ghost-saints-2,dryads,ghostSaints,leaf
 eris-soldiers,dryads,soldiers,leaf
-garnet-vampire,jewels,vampire,orb
-garnet-jewels-leader,jewels,leader,orb
+garnet-vampire,jewels,deity,orb
+garnet-jewels-leader,jewels,representative,orb
 garnet-jewels,jewels,jewels,orb
 hades-gods,specters,deity,surplice
 hades-gods-persephone,specters,persephone,surplice
