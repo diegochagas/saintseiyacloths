@@ -66,6 +66,15 @@ describe("saints data", () => {
     expect(saints.find((saint) => saint.id === "588")?.name).toBe("");
   });
 
+  // Seiya's Synapse cloth is not an Athena cloth, so it must not be listed under "Gods".
+  it("the Supreme Synapse cloth has its own saints category", () => {
+    const group = saints.find((saint) => saint.id === "316")?.group;
+    expect(groups.find((row) => row.id === group)).toMatchObject({
+      class: "saints",
+      name: "supremeSynapse",
+    });
+  });
+
   it("every saint belongs to an existing group", () => {
     const orphans = saints
       .filter((saint) => !groupIds.has(saint.group))

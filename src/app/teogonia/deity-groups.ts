@@ -14,10 +14,6 @@ export interface DeityGroup {
   versions: ReturnType<typeof loadSaintData>[];
 }
 
-// "Supreme Synapse Gold Cloth Seiya" (saint 316) sits in the athena-gods group
-// but wears the unrelated Synapse cloth, not an Athena cloth — not a version of Athena.
-const EXCLUDED_SAINT_IDS = ["316"];
-
 const classNameKeyById: Record<string, string> = Object.fromEntries(
   classesJson.map((cls) => [cls.id, cls.name]),
 );
@@ -26,11 +22,7 @@ type Version = ReturnType<typeof loadSaintData>;
 
 function loadPantheonVersions(groupIds: string[]): Version[] {
   return saintsJson
-    .filter(
-      (saint) =>
-        groupIds.includes(saint.group) &&
-        !EXCLUDED_SAINT_IDS.includes(saint.id),
-    )
+    .filter((saint) => groupIds.includes(saint.group))
     .map((saint) => loadSaintData(saint));
 }
 
