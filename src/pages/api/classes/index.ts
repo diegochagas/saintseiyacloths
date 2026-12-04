@@ -140,7 +140,8 @@ export function getClassFacts(classData: { id: string; god: string }): ClassFact
   return {
     deity: namesJson.find((name) => name.id === classData.god)?.name,
     armor: mostCommon(classGroups.map((group) => group.cloth).filter(Boolean)),
-    groups: classGroups.length,
+    // The Deity is the god the class serves, not one of its groups.
+    groups: classGroups.filter((group) => group.name !== "deity").length,
     schemes: saintsJson.filter((saint) => groupIds.has(saint.group)).length,
   };
 }

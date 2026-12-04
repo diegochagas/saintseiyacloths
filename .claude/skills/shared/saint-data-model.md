@@ -65,6 +65,9 @@ new id in `names.csv` only (use max id + 1 across BOTH files to stay collision-f
 - `id` — kebab slug. Athena constellations: `athena-saints-<n>` (next free number — never renumber).
   Other armies: descriptive slugs like `poseidon-mariners-generals`, `odin-gods`, `hades-celestial-star-6`.
 - `class` — id in `classes.csv` (`saints`, `specters`, `mariners`…).
+- The `<army>-gods` group is named `deity` and holds only the class's main god (and hosts wearing
+  that god's cloth). Every other god gets a group of their own, `<army>-gods-<god>`, with the god's
+  name as i18n key, also listed next to it in `src/app/teogonia/pantheons.ts`.
 - `name` — **i18n key** (e.g. `orionConstellation`) that must exist in all 4 messages files.
 - `cloth` — i18n key of the armor type: `cloth`, `scale`, `surplice`, `glory`, `robe`, `kamui`,
   `chronotector`, `yoroigear`, `soma`, `shell`…
