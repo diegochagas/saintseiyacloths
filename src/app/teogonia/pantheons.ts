@@ -86,6 +86,6 @@ export const pantheons: Pantheon[] = [
   {
     labelKey: "teogoniaOriginalDeities",
     accent: "bg-purple-800",
-    groupIds: ["garnet-vampire", "bellatrix-gods", "lamech-gods", "hakuryu-gods"],
+    groupIds: ["garnet-vampire", "bellatrix-gods", "lamech-gods", "hakuryu-gods", "apollo-fallen-angels"],
   },
 ];

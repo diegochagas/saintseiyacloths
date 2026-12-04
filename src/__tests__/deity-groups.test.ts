@@ -2,8 +2,9 @@
  * Each class keeps only its main god (and the hosts wearing that god's cloth) in
  * "Deity"; every other god has a category of their own.
  */
-import { getClassFacts } from "@/pages/api/classes";
+import { getClassFacts, getSaintsByClass } from "@/pages/api/classes";
 import { pantheons } from "@/app/teogonia/pantheons";
+import classes from "@/pages/api/data/classes.json";
 import groups from "@/pages/api/data/groups.json";
 import saints from "@/pages/api/data/saints.json";
 
@@ -61,5 +62,27 @@ describe("deity categories", () => {
   it("the class profile does not count Deity among its groups", () => {
     const all = groups.filter((group) => group.class === "fairies").length;
     expect(getClassFacts({ id: "fairies", god: "492" }).groups).toBe(all - 1);
+  });
+});
+
+// Apollo was listed as their deity, but the film's fallen angels serve Lucifer.
+describe("fallen angels", () => {
+  const fallen = classes.find((entry) => entry.id === "fallen-angels")!;
+
+  it("have Lucifer as their deity, alone in the Deity category", () => {
+    expect(getClassFacts(fallen)).toMatchObject({ deity: "Lucifer", groups: 4, schemes: 5 });
+    expect(groups.find((group) => group.id === "apollo-fallen-angels")?.name).toBe("deity");
+    expect(saintIds("apollo-fallen-angels")).toEqual(["283"]);
+  });
+
+  it("still list all five schemes, each serving Lucifer", () => {
+    const listed = getSaintsByClass(fallen, fallen.id).data.flatMap((group) => group.saints);
+    expect(listed).toHaveLength(5);
+    expect(new Set(listed.map((saint) => saint.god?.name))).toEqual(new Set(["Lucifer"]));
+  });
+
+  it("leave Apollo's own angels with Apollo", () => {
+    expect(classes.find((entry) => entry.id === "angels")?.god).toBe("28");
+    expect(saints.find((saint) => saint.id === "779")?.god).toBe("28");
   });
 });
