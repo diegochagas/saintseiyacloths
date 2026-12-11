@@ -125,33 +125,11 @@ scheme.
 
 ## AI tooling (Claude Code)
 
-The repo ships [Claude Code](https://claude.com/claude-code) skills in `.claude/skills/`
-that automate the whole catalogue workflow. In a Claude Code session opened at the repo
-root, invoke them by name (`/add-saint …`) or just describe what you want.
-
-| Skill                | What it does                                                                                                                                            |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `add-saint`          | Register a NEW saint from a cloth-scheme image: identifies it, renames/resizes, archives the original, updates CSVs + i18n, rebuilds JSON, commits.       |
-| `update-saint`       | Swap in a better image for an EXISTING saint (image + artist credit only, no data changes).                                                              |
-| `create-cloth-scheme`| Generate a full official-style scheme sheet from a base image with Higgsfield AI, in an official artist's style or the image's own.                      |
-| `draw-armor`         | Draw the armor's OBJECT/totem form from a sketch of the knight wearing it, in a chosen series style or the sketch's own.                                 |
-| `change-saint-style` | Redraw a knight / armor / full scheme in another series style (classic, Episode G, Lost Canvas, Saintia Shō…), preserving design and composition.        |
-| `build-saint`        | Composite a complete scheme sheet with GIMP: series background template + armor + character + 4 AI-drafted part insets (pointer circles aimed at the matching part) + labeled arrows. Deterministic text and layout — the AI only draws the art pieces. Delivers a flattened JPG plus a layered, editable `.xcf` for manual touch-ups. |
-
-Generation skills stage results in the gitignored `tmp/` folder and never touch the
-database; you review the sheet and then run `add-saint`/`update-saint`.
-
-Shared references live in `.claude/skills/shared/` (data model, series→style mapping,
-Telegram notes). Series style names resolve to database examples via
-`.claude/skills/shared/style-map.md`.
-
-### The saint-builder agent
-
-`.claude/agents/saint-builder.md` is a project subagent that runs the heavy middle of
-`build-saint` — art-piece generation, transparency prep, and the GIMP compose/QC
-iteration — in an isolated context. The `build-saint` skill spawns it automatically; you
-don't call it directly. Identification, your approval of the finished sheet, and database
-registration always happen in the main conversation.
+The catalogue workflow is automated by Claude Code skills (`add-saint`, `update-saint`,
+`create-cloth-scheme`, `draw-armor`, `change-saint-style`, `build-saint`,
+`redraw-to-episode-g-style`). Since 2026-12-11 they live in the author's private homelab
+office, where a Designer bot runs them as jobs inside this checkout; they are no longer
+shipped in this repository. The templates below and the CSV/JSON pipeline they work on stay here.
 
 ### Templates
 
@@ -178,7 +156,7 @@ entry, and make sure the database has a few reference schemes for that series.
 - **ComfyUI** (optional) — a local Qwen-Image-Edit-2511 server used by `build-saint` to draw
   the 4 part insets for free instead of spending credits; it is the default for that step and
   falls back to Higgsfield with `--backend higgsfield`. Model files and settings are listed
-  under "Local backend" in `.claude/skills/build-saint/SKILL.md`. The style skills
+  under "Local backend" in the `build-saint` skill. The style skills
   (`draw-armor`, `change-saint-style`, `redraw-to-episode-g-style`, `create-cloth-scheme`)
   always use Higgsfield — the local model ignores style references.
 

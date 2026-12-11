@@ -25,7 +25,8 @@ Language: TypeScript, Next.js App Router. Style is whatever `npx eslint .` accep
 
 - Functions 4–20 lines; React components ≤40 lines, split into hooks/subcomponents.
   Files ≤300 lines, hard max 500. ESLint limits live in `eslint-clean-code.mjs`;
-  `scripts/clean-code-audit` (in `scripts/check`) reports Python/bash offenders in `.claude/skills/*/scripts`.
+  `scripts/clean-code-audit` (in `scripts/check`) reports Python/bash offenders. The Claude Code skills moved to
+  the homelab office on 2026-12-11 (their scripts are checked there).
 - One responsibility per module. Layout: `src/app/<route>/` pages, `src/app/components/`,
   `src/helpers/`, `src/i18n/` + `messages/`, generated data in `public/data/`, tests in `src/__tests__/`, `e2e/`.
 - Names specific and searchable (<5 grep hits). Banned: `data`, `handler`, `utils`, `Manager`, `Service`.
