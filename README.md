@@ -127,9 +127,10 @@ scheme.
 
 The catalogue workflow is automated by Claude Code skills (`add-saint`, `update-saint`,
 `create-cloth-scheme`, `draw-armor`, `change-saint-style`, `build-saint`,
-`redraw-to-episode-g-style`). Since 2026-12-11 they live in the author's private homelab
-office, where a Designer bot runs them as jobs inside this checkout; they are no longer
-shipped in this repository. The templates below and the CSV/JSON pipeline they work on stay here.
+`redraw-to-episode-g-style`). Since 2026-12-19 they live in the author's
+[my-skills](https://github.com/diegochagas/my-skills) repository (in his private homelab office
+from 2026-12-11 until then) and work inside this checkout; they are no longer shipped in this
+repository. The templates below and the CSV/JSON pipeline they work on stay here.
 
 ### Templates
 
