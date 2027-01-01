@@ -126,40 +126,21 @@ scheme.
 ## AI tooling (Claude Code)
 
 The catalogue workflow is automated by Claude Code skills (`add-saint`, `update-saint`,
-`create-cloth-scheme`, `draw-armor`, `change-saint-style`, `build-saint`,
+`create-cloth-scheme`, `draw-cloth`, `draw-saint`, `change-saint-style`, `build-cloth-scheme`,
 `redraw-to-episode-g-style`). Since 2026-12-19 they live in the author's
 [my-skills](https://github.com/diegochagas/my-skills) repository (in his private homelab office
 from 2026-12-11 until then) and work inside this checkout; they are no longer shipped in this
-repository. The templates below and the CSV/JSON pipeline they work on stay here.
-
-### Templates
-
-`templates/cloth-scheme/` holds the GIMP assets `build-saint` composites from:
-
-- `background-<style>.xcf` — one per series (classic, lost-canvas, saintia-sho so far),
-  always on white, with editable text layers for the sheet titles.
-- `circle.xcf` / `arrow.xcf` — the inset backdrop (a white circle with a pointer tail the
-  script rotates toward the part it refers to), and the pointer arrow (head, black star and
-  label; the connecting line is drawn by the script).
-- `manifest.json` — maps each template's text layers to roles (character/cloth/group).
-
-To support a new series style: add its `background-<style>.xcf` plus a `manifest.json`
-entry, and make sure the database has a few reference schemes for that series.
+repository. The CSV/JSON pipeline they work on stays here.
 
 ### Requirements
 
 - **Claude Code** — runs the skills/agent.
 - **ImageMagick** (`convert`, `identify`) — resizing, cropping, transparency.
-- **GIMP 3**: [GIMPhoto](https://github.com/diegochagas/gimphoto) (Flatpak `io.github.diegochagas.GIMPhoto`) — headless compositing for `build-saint`. Fonts used
-  by the templates must be installed on the host.
 - **Higgsfield CLI** — image generation. Authenticate with `higgsfield auth login`
   (browser); no API keys are stored in the repo.
-- **ComfyUI** (optional) — a local Qwen-Image-Edit-2511 server used by `build-saint` to draw
-  the 4 part insets for free instead of spending credits; it is the default for that step and
-  falls back to Higgsfield with `--backend higgsfield`. Model files and settings are listed
-  under "Local backend" in the `build-saint` skill. The style skills
-  (`draw-armor`, `change-saint-style`, `redraw-to-episode-g-style`, `create-cloth-scheme`)
-  always use Higgsfield — the local model ignores style references.
+- **ComfyUI** and **PhotoCraft** — used by `draw-cloth`, `draw-saint` and `build-cloth-scheme`, which draw
+  with local models and write PSDs; their settings are described in those skills. `change-saint-style`,
+  `redraw-to-episode-g-style` and `create-cloth-scheme` use Higgsfield.
 
 ### Configuration & secrets
 
@@ -171,14 +152,6 @@ TELEGRAM_BOT_TOKEN=<your bot token>
 TELEGRAM_CHAT_ID=<your chat id>
 ```
 
-Optionally, `~/.config/saintseiyacloths/comfyui.env` points `build-saint`'s local backend at
-your ComfyUI server:
-
-```bash
-COMFYUI_URL=http://127.0.0.1:8188
-COMFYUI_SERVICE=<systemd --user unit name>
-```
-
-The skills read these to send result notifications and to reach the local model; if a file is
-missing they skip the notification / fall back to Higgsfield and tell you, nothing breaks. Higgsfield credentials are managed entirely by
+The skills read it to send result notifications; if the file is missing they skip the
+notification and tell you, nothing breaks. Higgsfield credentials are managed entirely by
 its CLI session (`higgsfield auth login`).
